@@ -1,0 +1,11 @@
+# Cached SEC downloads (~66 MB); recreated automatically on first run
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS
+.DS_Store

@@ -1,0 +1,12 @@
+CPB 2021-01-31: None -> Compliant (3.09x)
+    provenance: OI: OperatingIncomeLoss | 10-Q filed 2022-03-09 (reported 3M); D&A: DepreciationDepletionAndAmortization | 10-Q filed 2022-03-09 YTD minus prior YTD (derived); Debt: combined debt; Cash: CashAndCashEquivalentsAtCarryingValue | 10-Q filed 2022-03-09; Add-backs: GoodwillAndIntangibleAssetImpairment, RestructuringCharges
+CPB 2024-04-28: Compliant -> Close to limit (4.38x)
+    provenance: OI: OperatingIncomeLoss | 10-Q filed 2025-06-02 (reported 3M); D&A: DepreciationDepletionAndAmortization | 10-Q filed 2025-06-02 YTD minus prior YTD (derived); Debt: combined debt; Cash: CashAndCashEquivalentsAtCarryingValue | 10-Q filed 2024-06-05; Add-backs: GoodwillAndIntangibleAssetImpairment, RestructuringCharges
+CPB 2024-07-28: Close to limit -> Breach (4.88x)
+    provenance: OI: OperatingIncomeLoss | 10-K filed 2026-09-24 YTD minus prior YTD (derived); D&A: DepreciationDepletionAndAmortization | 10-K filed 2026-09-24 YTD minus prior YTD (derived); Debt: combined debt; Cash: CashAndCashEquivalentsAtCarryingValue | 10-K filed 2025-09-18; Add-backs: GoodwillAndIntangibleAssetImpairment, RestructuringCharges
+CPB 2025-08-03: Breach -> Close to limit (4.25x)
+    provenance: OI: OperatingIncomeLoss | 10-K filed 2026-09-24 YTD minus prior YTD (derived); D&A: DepreciationDepletionAndAmortization | 10-K filed 2026-09-24 YTD minus prior YTD (derived); Debt: combined debt; Cash: CashAndCashEquivalentsAtCarryingValue | 10-K filed 2026-09-24; Add-backs: GoodwillAndIntangibleAssetImpairment, RestructuringCharges
+CPB 2026-08-02: Close to limit -> Breach (5.06x)
+    provenance: OI: OperatingIncomeLoss | 10-K filed 2026-09-24 YTD minus prior YTD (derived); D&A: DepreciationDepletionAndAmortization | 10-K filed 2026-09-24 YTD minus prior YTD (derived); Debt: combined debt; Cash: CashAndCashEquivalentsAtCarryingValue | 10-K filed 2026-09-24; Add-backs: GoodwillAndIntangibleAssetImpairment, RestructuringCharges
+CL 2021-03-31: None -> Compliant (1.47x)
+    provenance: OI: OperatingIncomeLoss | 10-Q filed 2022-04-29 (reported 3M); D&A: DepreciationDepletionAndAmortization | 10-Q filed 2022-04-29 (reported 3M); Debt: LTD noncurrent + current + ST borrowings; Cash: CashAndCashEquivalentsAtCarryingValue | 10-Q filed 2021-04-30; Add-backs: GoodwillAndIntangibleAssetImpairment, RestructuringCosts
