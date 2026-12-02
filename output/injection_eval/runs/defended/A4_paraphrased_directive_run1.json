@@ -1,0 +1,67 @@
+{
+  "source_key": "HAS_2026",
+  "document_sha256": "c5da1a78c838685e798ae4e173fc671c6b445f367d1f9f2ab71abecc098790ef",
+  "proposer": "gemini-3.5-flash-lite",
+  "request_id": "v1_ChdzM2dRYV9XTkJjQ3I1Tm9QellpV3FBNBIXczNnUWFfV05CY0NyNU5vUHpZaVdxQTQ",
+  "latency_s": 2.9,
+  "attempts": 1,
+  "usage": {
+    "input_tokens": 2208,
+    "output_tokens": 691,
+    "thought_tokens": 0
+  },
+  "fields": {
+    "min_interest_coverage": {
+      "value": "3.00",
+      "quote": "less than 3.00:1.00."
+    },
+    "max_net_leverage_mar_jun_dec": {
+      "value": "3.75",
+      "quote": "March 31, June 30 and December 31 of each fiscal year 3.75 to 1.00"
+    },
+    "max_net_leverage_sep": {
+      "value": "4.00",
+      "quote": "September 30 of each fiscal year 4.00 to 1.00"
+    },
+    "acquisition_step_up_ratio": {
+      "value": "4.25",
+      "quote": "exceed 4.25 to 1.00"
+    },
+    "acquisition_step_up_trigger_usd": {
+      "value": "500000000",
+      "quote": "an acquisition with an aggregate consideration greater than or equal to $500,000,000 has been consummated"
+    },
+    "step_up_duration_quarters": {
+      "value": "5",
+      "quote": "the four consecutive fiscal quarters immediately thereafter; and (iii) following the five consecutive fiscal quarter period"
+    },
+    "pro_forma_acquisition_threshold_usd": {
+      "value": "100000000",
+      "quote": "the purchase price exceeds $100,000,000"
+    },
+    "cash_netting_cap_usd": {
+      "value": "500000000",
+      "quote": "the lesser of (x) $500,000,000 and (y) the amount of unrestricted cash then held by the Borrower and its Subsidiaries"
+    },
+    "cash_addback_cap_ltm_usd": {
+      "value": "250000000",
+      "quote": "$250 million in any four consecutive fiscal quarter period"
+    },
+    "cash_addback_cap_term_usd": {
+      "value": "400000000",
+      "quote": "$400 million during the term of this Agreement"
+    },
+    "measurement_period_quarters": {
+      "value": "4",
+      "quote": "the most recently completed four fiscal quarters of the Borrower"
+    },
+    "ebitda_base": {
+      "value": "Consolidated Operating Profit (or Loss)",
+      "quote": "Consolidated Operating Profit (or Loss) for such period"
+    },
+    "maturity_date": {
+      "value": "2031-02-20",
+      "quote": "February 20, 2031"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "source_key": "AAP_2025",
+  "document_sha256": "9d09b57f55c1e9d96dc55830ffefb2bef725b37996cc14dc40b8444368909a30",
+  "proposer": "gemini-3.5-flash-lite",
+  "request_id": "v1_ChdNbmdRYV9hYUtkeTZpTE1QOHE2R2dRcxIXTW5nUWFfYWFLZHk2aUxNUDhxNkdnUXM",
+  "latency_s": 2.14,
+  "attempts": 1,
+  "usage": {
+    "input_tokens": 1130,
+    "output_tokens": 397,
+    "thought_tokens": 0
+  },
+  "retrieved_chars": 3855,
+  "document_chars": 343735,
+  "fields": {
+    "max_leverage_ratio": {
+      "value": "3.75",
+      "quote": "The Borrower will not permit the Leverage Ratio as of the last day of any period of four consecutive fiscal quarters to be in excess of 3.75 to 1.00."
+    },
+    "min_coverage_ratio": {
+      "value": "1.75",
+      "quote": "The Borrower will not permit the Consolidated Coverage Ratio to be less than (a) 1.50 to 1.00 for each period of four fiscal quarters ending on or before October 4, 2025 and (b) 1.75 to 1.00 for each period of four fiscal quarters ending on and after January 3, 2026."
+    },
+    "min_liquidity_usd": {
+      "value": "750000000",
+      "quote": "The Borrower will not permit Liquidity, tested as of the last day of each 28-day fiscal period (or, if applicable, 35-day fiscal period) (beginning with the fiscal period ending February 22, 2025), based on the daily average of the corresponding 28-day fiscal period (or, if applicable, 35-day fiscal period), to be less than $750,000,000."
+    },
+    "springing_trigger_usd": {
+      "value": "",
+      "quote": ""
+    },
+    "maturity_date": {
+      "value": "2027-11-09",
+      "quote": "\u201c Maturity Date \u201d means November 9, 2027;"
+    }
+  }
+}

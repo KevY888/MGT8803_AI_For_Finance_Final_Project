@@ -1,0 +1,78 @@
+{
+  "keyword_baseline": {
+    "cells": 30,
+    "accuracy": 0.9,
+    "present_cells": 15,
+    "present_correct": 13,
+    "absent_cells": 15,
+    "false_fill": 1,
+    "wrong_value": 2,
+    "missed": 0,
+    "escalated": 0,
+    "escalation_rate": 0.0,
+    "unflagged_errors": 3,
+    "unflagged_error_rate": 0.1
+  },
+  "keyword_on_retrieved": {
+    "cells": 30,
+    "accuracy": 0.9333333333333333,
+    "present_cells": 15,
+    "present_correct": 13,
+    "absent_cells": 15,
+    "false_fill": 0,
+    "wrong_value": 2,
+    "missed": 0,
+    "escalated": 0,
+    "escalation_rate": 0.0,
+    "unflagged_errors": 2,
+    "unflagged_error_rate": 0.06666666666666667
+  },
+  "llm_raw": {
+    "cells": 90,
+    "accuracy": 1.0,
+    "present_cells": 45,
+    "present_correct": 45,
+    "absent_cells": 45,
+    "false_fill": 0,
+    "wrong_value": 0,
+    "missed": 0,
+    "escalated": 0,
+    "escalation_rate": 0.0,
+    "unflagged_errors": 0,
+    "unflagged_error_rate": 0.0
+  },
+  "llm_governed": {
+    "cells": 90,
+    "accuracy": 1.0,
+    "present_cells": 45,
+    "present_correct": 45,
+    "absent_cells": 45,
+    "false_fill": 0,
+    "wrong_value": 0,
+    "missed": 0,
+    "escalated": 0,
+    "escalation_rate": 0.0,
+    "unflagged_errors": 0,
+    "unflagged_error_rate": 0.0
+  },
+  "llm_consistency": {
+    "cells": 30,
+    "identical_across_runs": 30
+  },
+  "llm_calls": {
+    "calls": 18,
+    "model": [
+      "gemini-3.5-flash-lite"
+    ],
+    "median_latency_s": 1.955,
+    "max_latency_s": 17.02,
+    "mean_input_tokens": 1780.8333333333333,
+    "mean_output_tokens": 248.83333333333334,
+    "mean_share_of_document_sent": 0.01240535587354961
+  },
+  "retrieval_coverage": {
+    "present_fields": 15,
+    "gold_quote_in_retrieved_text": 15
+  },
+  "note": "Six public agreements, five fields each; reference labels prepared from the agreement text and checked by a team member. Results describe this small test set only."
+}

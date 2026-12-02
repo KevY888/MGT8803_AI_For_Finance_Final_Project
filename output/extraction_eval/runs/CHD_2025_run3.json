@@ -1,0 +1,37 @@
+{
+  "source_key": "CHD_2025",
+  "document_sha256": "172222657cef07bb97c2e5378380ab4cee82026141d540945d7cbd023497d3fa",
+  "proposer": "gemini-3.5-flash-lite",
+  "request_id": "v1_ChdLSGdRYV82bE1PMnN5dE1QcnBtOWtBaxIXS0hnUWFfNmxNTzJzeXRNUHJwbTlrQWs",
+  "latency_s": 1.61,
+  "attempts": 1,
+  "usage": {
+    "input_tokens": 1042,
+    "output_tokens": 200,
+    "thought_tokens": 0
+  },
+  "retrieved_chars": 3655,
+  "document_chars": 423878,
+  "fields": {
+    "max_leverage_ratio": {
+      "value": "",
+      "quote": ""
+    },
+    "min_coverage_ratio": {
+      "value": "3.75",
+      "quote": "Permit the Interest Coverage Ratio as of the last day of any fiscal quarter, for the Measurement Period then ended, to be less than 3.75 to 1.00."
+    },
+    "min_liquidity_usd": {
+      "value": "",
+      "quote": ""
+    },
+    "springing_trigger_usd": {
+      "value": "",
+      "quote": ""
+    },
+    "maturity_date": {
+      "value": "2030-07-17",
+      "quote": "\u201c Maturity Date \u201d means July 17, 2030;"
+    }
+  }
+}

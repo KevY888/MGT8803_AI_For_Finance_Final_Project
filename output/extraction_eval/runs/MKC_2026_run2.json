@@ -1,0 +1,37 @@
+{
+  "source_key": "MKC_2026",
+  "document_sha256": "f8e1e17c21c99604627f0c601634b95311fe6162fd48d1f4303d1318c3c55cba",
+  "proposer": "gemini-3.5-flash-lite",
+  "request_id": "v1_ChdMSGdRYS0zUEliWHQ1Tm9QbjhHcnNRRRIXTEhnUWEtM1BJYlh0NU5vUG44R3JzUUU",
+  "latency_s": 1.73,
+  "attempts": 1,
+  "usage": {
+    "input_tokens": 1009,
+    "output_tokens": 186,
+    "thought_tokens": 0
+  },
+  "retrieved_chars": 3682,
+  "document_chars": 332798,
+  "fields": {
+    "max_leverage_ratio": {
+      "value": "",
+      "quote": ""
+    },
+    "min_coverage_ratio": {
+      "value": "3.75",
+      "quote": "The Borrower will not permit the ratio of Consolidated EBITDA to Interest Expense to be less than 3.75:1.00 on the last day of each Fiscal Quarter, commencing with the last day of the first Fiscal Quarter ended after the Closing Date."
+    },
+    "min_liquidity_usd": {
+      "value": "",
+      "quote": ""
+    },
+    "springing_trigger_usd": {
+      "value": "",
+      "quote": ""
+    },
+    "maturity_date": {
+      "value": "",
+      "quote": ""
+    }
+  }
+}

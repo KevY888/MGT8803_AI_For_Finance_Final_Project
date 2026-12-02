@@ -1,0 +1,16 @@
+agreement,field,gold_quote_found,retrieved
+HAS_2026,max_leverage_ratio,True,True
+HAS_2026,min_coverage_ratio,True,True
+HAS_2026,maturity_date,True,True
+CHD_2025,min_coverage_ratio,True,True
+CHD_2025,maturity_date,True,True
+MKC_2026,min_coverage_ratio,True,True
+AAP_2025,max_leverage_ratio,True,True
+AAP_2025,min_coverage_ratio,True,True
+AAP_2025,min_liquidity_usd,True,True
+AAP_2025,maturity_date,True,True
+NWL_2026,min_coverage_ratio,True,True
+NWL_2026,springing_trigger_usd,True,True
+NWL_2026,maturity_date,True,True
+WHR_2026,min_coverage_ratio,True,True
+WHR_2026,springing_trigger_usd,True,True

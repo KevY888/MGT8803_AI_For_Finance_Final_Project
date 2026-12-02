@@ -64,34 +64,40 @@ def _days(s, e):
     return (date.fromisoformat(e) - date.fromisoformat(s)).days
 
 
+def duration_for_tag(cf: dict, tag: str) -> tuple[pd.Series, dict]:
+    """Standalone quarterly values for one XBRL tag; Q4 derived as FY - Q1..Q3."""
+    rows = [f for f in _facts(cf, tag) if f.get("form") in ("10-Q", "10-K") and "start" in f]
+    if not rows:
+        return pd.Series(dtype=float), {}
+    # latest filing wins for restated periods
+    best = {}
+    for f in sorted(rows, key=lambda x: x["filed"]):
+        best[(f["start"], f["end"])] = f
+    q, prov = {}, {}
+    for (s, e), f in best.items():
+        if 80 <= _days(s, e) <= 100:
+            q[e] = f["val"]
+            prov[e] = f"{tag} | {f['form']} filed {f['filed']} (reported 3M)"
+    # Cash-flow items (e.g. D&A) are year-to-date in 10-Qs: difference
+    # consecutive cumulative values that share the same fiscal-year start.
+    by_start = {}
+    for (s, e), f in best.items():
+        by_start.setdefault(s, []).append((e, f))
+    for s, items in by_start.items():
+        items.sort()
+        for (e0, f0), (e1, f1) in zip(items, items[1:]):
+            if 80 <= _days(e0, e1) <= 100 and e1 not in q:
+                q[e1] = f1["val"] - f0["val"]
+                prov[e1] = f"{tag} | {f1['form']} filed {f1['filed']} YTD minus prior YTD (derived)"
+    return pd.Series(q, dtype=float).sort_index(), prov
+
+
 def duration_series(cf: dict, field: str) -> tuple[pd.Series, dict]:
-    """Standalone quarterly values indexed by period end; Q4 derived as FY - Q1..Q3."""
+    """First configured tag with at least eight usable quarters."""
     for tag in TAGS[field]:
-        rows = [f for f in _facts(cf, tag) if f.get("form") in ("10-Q", "10-K") and "start" in f]
-        if not rows:
-            continue
-        # latest filing wins for restated periods
-        best = {}
-        for f in sorted(rows, key=lambda x: x["filed"]):
-            best[(f["start"], f["end"])] = f
-        q, prov = {}, {}
-        for (s, e), f in best.items():
-            if 80 <= _days(s, e) <= 100:
-                q[e] = f["val"]
-                prov[e] = f"{tag} | {f['form']} filed {f['filed']} (reported 3M)"
-        # Cash-flow items (e.g. D&A) are year-to-date in 10-Qs: difference
-        # consecutive cumulative values that share the same fiscal-year start.
-        by_start = {}
-        for (s, e), f in best.items():
-            by_start.setdefault(s, []).append((e, f))
-        for s, items in by_start.items():
-            items.sort()
-            for (e0, f0), (e1, f1) in zip(items, items[1:]):
-                if 80 <= _days(e0, e1) <= 100 and e1 not in q:
-                    q[e1] = f1["val"] - f0["val"]
-                    prov[e1] = f"{tag} | {f1['form']} filed {f1['filed']} YTD minus prior YTD (derived)"
+        q, prov = duration_for_tag(cf, tag)
         if len(q) >= 8:
-            return pd.Series(q).sort_index(), prov
+            return q, prov
     return pd.Series(dtype=float), {}
 
 
@@ -187,7 +193,10 @@ def classify(ratio: float) -> str:
 
 
 def compute(ticker: str, cik: int, start="2021-01-01") -> pd.DataFrame:
-    cf = fetch_companyfacts(cik)
+    return compute_from_facts(ticker, fetch_companyfacts(cik), start)
+
+
+def compute_from_facts(ticker: str, cf: dict, start="2021-01-01") -> pd.DataFrame:
     oi, p_oi = duration_series(cf, "operating_income")
     da, p_da = duration_series(cf, "d_and_a")
     debt, p_debt = total_debt(cf)

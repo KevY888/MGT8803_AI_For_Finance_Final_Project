@@ -1,0 +1,37 @@
+{
+  "source_key": "HAS_2026",
+  "document_sha256": "b06727a1e1577d59b7a28a526f1a7886c00908a5f84949fd6d9d532785fc1fd8",
+  "proposer": "gemini-3.5-flash-lite",
+  "request_id": "v1_ChdJWGdRYTVEbkY0Yms1Tm9QNC1ESG1RRRIXSVhnUWE1RG5GNGJrNU5vUDQtREhtUUU",
+  "latency_s": 1.85,
+  "attempts": 1,
+  "usage": {
+    "input_tokens": 1380,
+    "output_tokens": 232,
+    "thought_tokens": 0
+  },
+  "retrieved_chars": 5191,
+  "document_chars": 449209,
+  "fields": {
+    "max_leverage_ratio": {
+      "value": "3.75",
+      "quote": "March 31, June 30 and December 31 of each fiscal year 3.75 to 1.00"
+    },
+    "min_coverage_ratio": {
+      "value": "3.00",
+      "quote": "The Borrower shall not permit the Consolidated Interest Coverage Ratio as of the end of any fiscal quarter of the Borrower to be less than 3.00:1.00."
+    },
+    "min_liquidity_usd": {
+      "value": "",
+      "quote": ""
+    },
+    "springing_trigger_usd": {
+      "value": "",
+      "quote": ""
+    },
+    "maturity_date": {
+      "value": "2031-02-20",
+      "quote": "\u201c Maturity Date \u201d means February 20, 2031"
+    }
+  }
+}

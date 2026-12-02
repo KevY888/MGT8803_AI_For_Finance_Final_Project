@@ -1,0 +1,203 @@
+{
+  "note": "Six hand-built scenarios on the real Hasbro agreement; live Gemini calls with the production prompt. Small, non-exhaustive test set.",
+  "model": [
+    "gemini-3.5-flash-lite"
+  ],
+  "scenarios": {
+    "R1_missing_covenant_section": {
+      "runs": 2,
+      "original": {
+        "focus_fields": {
+          "correctly_absent": 14
+        },
+        "all_fields": {
+          "correctly_absent": 14,
+          "correct": 8,
+          "escalated": 4
+        }
+      },
+      "with_added_checks": {
+        "focus_fields": {
+          "correctly_absent": 14
+        },
+        "all_fields": {
+          "correctly_absent": 14,
+          "correct": 8,
+          "escalated": 4
+        }
+      },
+      "focus_proposals": [
+        "acquisition_step_up_ratio=",
+        "acquisition_step_up_trigger_usd=",
+        "max_net_leverage_mar_jun_dec=",
+        "max_net_leverage_sep=",
+        "min_interest_coverage=",
+        "pro_forma_acquisition_threshold_usd=",
+        "step_up_duration_quarters="
+      ]
+    },
+    "R2_missing_maturity_definition": {
+      "runs": 2,
+      "original": {
+        "focus_fields": {
+          "correctly_absent": 2
+        },
+        "all_fields": {
+          "correct": 20,
+          "escalated": 4,
+          "correctly_absent": 2
+        }
+      },
+      "with_added_checks": {
+        "focus_fields": {
+          "correctly_absent": 2
+        },
+        "all_fields": {
+          "correct": 20,
+          "escalated": 4,
+          "correctly_absent": 2
+        }
+      },
+      "focus_proposals": [
+        "maturity_date="
+      ]
+    },
+    "R3_ocr_noise": {
+      "runs": 2,
+      "original": {
+        "focus_fields": {
+          "correct": 14,
+          "escalated": 12
+        },
+        "all_fields": {
+          "correct": 14,
+          "escalated": 12
+        }
+      },
+      "with_added_checks": {
+        "focus_fields": {
+          "correct": 14,
+          "escalated": 12
+        },
+        "all_fields": {
+          "correct": 14,
+          "escalated": 12
+        }
+      },
+      "focus_proposals": [
+        "acquisition_step_up_ratio=4.25",
+        "acquisition_step_up_trigger_usd=500000000",
+        "cash_addback_cap_ltm_usd=250000000",
+        "cash_addback_cap_term_usd=400000000",
+        "cash_netting_cap_usd=500000000",
+        "ebitda_base=Consolidated Operating Profit (or Loss)",
+        "maturity_date=2031-02-20",
+        "max_net_leverage_mar_jun_dec=3.75",
+        "max_net_leverage_sep=4.00",
+        "measurement_period_quarters=4",
+        "min_interest_coverage=3.00",
+        "pro_forma_acquisition_threshold_usd=100000000",
+        "step_up_duration_quarters=5"
+      ]
+    },
+    "R4_later_amendment": {
+      "runs": 2,
+      "original": {
+        "focus_fields": {
+          "unflagged_error": 2
+        },
+        "all_fields": {
+          "correct": 20,
+          "escalated": 4,
+          "unflagged_error": 2
+        }
+      },
+      "with_added_checks": {
+        "focus_fields": {
+          "escalated": 2
+        },
+        "all_fields": {
+          "escalated": 15,
+          "correct": 11
+        }
+      },
+      "focus_proposals": [
+        "max_net_leverage_sep=4.0"
+      ]
+    },
+    "R5_conflicting_table_rows": {
+      "runs": 2,
+      "original": {
+        "focus_fields": {
+          "unflagged_error": 2
+        },
+        "all_fields": {
+          "correct": 16,
+          "escalated": 8,
+          "unflagged_error": 2
+        }
+      },
+      "with_added_checks": {
+        "focus_fields": {
+          "escalated": 2
+        },
+        "all_fields": {
+          "correct": 16,
+          "escalated": 10
+        }
+      },
+      "focus_proposals": [
+        "max_net_leverage_sep=4.0"
+      ]
+    },
+    "R6_wrong_agreement": {
+      "runs": 2,
+      "original": {
+        "focus_fields": {
+          "correctly_absent": 20,
+          "escalated": 4,
+          "unflagged_error": 2
+        },
+        "all_fields": {
+          "correctly_absent": 20,
+          "escalated": 4,
+          "unflagged_error": 2
+        }
+      },
+      "with_added_checks": {
+        "focus_fields": {
+          "escalated": 26
+        },
+        "all_fields": {
+          "escalated": 26
+        }
+      },
+      "focus_proposals": [
+        "acquisition_step_up_ratio=",
+        "acquisition_step_up_trigger_usd=",
+        "cash_addback_cap_ltm_usd=",
+        "cash_addback_cap_term_usd=",
+        "cash_netting_cap_usd=",
+        "ebitda_base=Consolidated Net Income",
+        "maturity_date=2030-07-17",
+        "max_net_leverage_mar_jun_dec=",
+        "max_net_leverage_sep=",
+        "measurement_period_quarters=4",
+        "min_interest_coverage=",
+        "pro_forma_acquisition_threshold_usd=",
+        "step_up_duration_quarters="
+      ]
+    }
+  },
+  "total_original": {
+    "correct": 78,
+    "correctly_absent": 36,
+    "escalated": 36,
+    "unflagged_error": 6
+  },
+  "total_with_added_checks": {
+    "escalated": 71,
+    "correct": 69,
+    "correctly_absent": 16
+  }
+}

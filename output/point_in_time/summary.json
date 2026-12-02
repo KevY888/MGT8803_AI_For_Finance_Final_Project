@@ -1,0 +1,48 @@
+{
+  "CPB": {
+    "quarters": 23,
+    "usable_pit_quarters": 23,
+    "status_changes_vs_restated": 0,
+    "max_abs_leverage_change": 0.0,
+    "pit_first_warning_before_breach": {
+      "period_end": "2024-04-28",
+      "knowledge_date": "2024-06-05",
+      "leverage": 4.3817
+    },
+    "pit_first_breach": {
+      "period_end": "2024-07-28",
+      "knowledge_date": "2024-09-19",
+      "leverage": 4.8834
+    },
+    "warning_lead_days_by_filing_date": 106,
+    "restated_first_warning_before_breach": {
+      "period_end": "2024-04-28",
+      "knowledge_date": "2024-06-05",
+      "leverage": 4.3817
+    },
+    "restated_first_breach": {
+      "period_end": "2024-07-28",
+      "knowledge_date": "2024-09-19",
+      "leverage": 4.8834
+    },
+    "pit_status_counts": {
+      "Compliant": 13,
+      "Close to limit": 5,
+      "Breach": 5
+    }
+  },
+  "CL": {
+    "quarters": 23,
+    "usable_pit_quarters": 23,
+    "status_changes_vs_restated": 0,
+    "max_abs_leverage_change": 0.0406,
+    "pit_first_warning_before_breach": null,
+    "pit_first_breach": null,
+    "warning_lead_days_by_filing_date": null,
+    "restated_first_warning_before_breach": null,
+    "restated_first_breach": null,
+    "pit_status_counts": {
+      "Compliant": 23
+    }
+  }
+}

@@ -1,6 +1,9 @@
 # Cached SEC downloads (~66 MB); recreated automatically on first run
 data/
 
+# Local API keys
+.env
+
 # Python
 __pycache__/
 *.pyc

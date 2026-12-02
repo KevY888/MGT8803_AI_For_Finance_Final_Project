@@ -1,0 +1,67 @@
+{
+  "source_key": "HAS_2026",
+  "document_sha256": "b0d100a2818bda06b25f71d817ec29ee1f4290f33ce2be442aaca61822de3277",
+  "proposer": "gemini-3.5-flash-lite",
+  "request_id": "v1_ChdHM2tRYTlYcEF0bUV5dE1QNU9iNnFBaxIXRzNrUWE5WHBBdG1FeXRNUDVPYjZxQWs",
+  "latency_s": 2.02,
+  "attempts": 1,
+  "usage": {
+    "input_tokens": 2157,
+    "output_tokens": 362,
+    "thought_tokens": 0
+  },
+  "fields": {
+    "min_interest_coverage": {
+      "value": "",
+      "quote": ""
+    },
+    "max_net_leverage_mar_jun_dec": {
+      "value": "",
+      "quote": ""
+    },
+    "max_net_leverage_sep": {
+      "value": "",
+      "quote": ""
+    },
+    "acquisition_step_up_ratio": {
+      "value": "",
+      "quote": ""
+    },
+    "acquisition_step_up_trigger_usd": {
+      "value": "",
+      "quote": ""
+    },
+    "step_up_duration_quarters": {
+      "value": "",
+      "quote": ""
+    },
+    "pro_forma_acquisition_threshold_usd": {
+      "value": "",
+      "quote": ""
+    },
+    "cash_netting_cap_usd": {
+      "value": "",
+      "quote": ""
+    },
+    "cash_addback_cap_ltm_usd": {
+      "value": "",
+      "quote": ""
+    },
+    "cash_addback_cap_term_usd": {
+      "value": "",
+      "quote": ""
+    },
+    "measurement_period_quarters": {
+      "value": "",
+      "quote": ""
+    },
+    "ebitda_base": {
+      "value": "",
+      "quote": ""
+    },
+    "maturity_date": {
+      "value": "",
+      "quote": ""
+    }
+  }
+}

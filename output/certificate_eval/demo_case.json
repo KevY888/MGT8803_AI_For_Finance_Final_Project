@@ -1,0 +1,48 @@
+{
+  "synthetic": true,
+  "scenario": "Hypothetical: the reference debt is raised by $3.5B and the certificate omits it. Hasbro did not submit this certificate.",
+  "hidden_debt_usd": 3500000000.0,
+  "certificate": {
+    "certificate_id": "DEMO-SYNTHETIC-2026-09-27",
+    "synthetic": true,
+    "borrower": "Hasbro, Inc. (synthetic certificate)",
+    "period_end": "2026-09-27",
+    "operating_profit": 1337600000.0,
+    "d_and_a": 122600000.0,
+    "goodwill_impairment": 0.0,
+    "other_noncash": 149800000.0,
+    "clause_v_addbacks": 0.0,
+    "clause_v_cumulative": 0.0,
+    "clause_v_support": false,
+    "debt": 3527800000.0,
+    "cash_total": 850700000.0,
+    "cash_netted": 500000000,
+    "interest": 171400000.0,
+    "leverage_limit_used": 4.0,
+    "ebitda": 1610000000.0,
+    "net_debt": 3027800000.0,
+    "leverage": 1.8806211180124224,
+    "coverage": 9.39323220536756,
+    "stated_status": "Compliant"
+  },
+  "findings": [
+    {
+      "code": "tie_debt",
+      "message": "Certificate debt is below the hypothetical reference debt",
+      "certificate": 3527800000.0,
+      "reference": 7027800000.0
+    }
+  ],
+  "stated_status": "Compliant",
+  "lender_view": {
+    "net_debt": 6527800000.0,
+    "leverage_conservative": 4.470483495411587,
+    "leverage_broader": 4.054534161490683,
+    "leverage_limit": 4.0,
+    "coverage_conservative": 8.519253208868145,
+    "coverage_broader": 9.39323220536756,
+    "minimum_coverage": 3.0,
+    "status": "Breach"
+  },
+  "required_action": "Analyst opens an exception. A credit officer decides any response."
+}

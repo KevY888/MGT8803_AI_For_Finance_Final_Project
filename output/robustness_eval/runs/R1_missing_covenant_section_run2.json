@@ -1,0 +1,67 @@
+{
+  "source_key": "HAS_2026",
+  "document_sha256": "94f57b92b0eaa0d1278f8cfa37442bae76fd47cbb10a2a4a13b774d8930b9eb2",
+  "proposer": "gemini-3.5-flash-lite",
+  "request_id": "v1_ChdFSHNRYTctbkJlMkl5dE1QdWIzb2tRVRIXRUhzUWE3LW5CZTJJeXRNUHViM29rUVU",
+  "latency_s": 2.2,
+  "attempts": 1,
+  "usage": {
+    "input_tokens": 1738,
+    "output_tokens": 486,
+    "thought_tokens": 0
+  },
+  "fields": {
+    "min_interest_coverage": {
+      "value": "",
+      "quote": ""
+    },
+    "max_net_leverage_mar_jun_dec": {
+      "value": "",
+      "quote": ""
+    },
+    "max_net_leverage_sep": {
+      "value": "",
+      "quote": ""
+    },
+    "acquisition_step_up_ratio": {
+      "value": "",
+      "quote": ""
+    },
+    "acquisition_step_up_trigger_usd": {
+      "value": "",
+      "quote": ""
+    },
+    "step_up_duration_quarters": {
+      "value": "",
+      "quote": ""
+    },
+    "pro_forma_acquisition_threshold_usd": {
+      "value": "",
+      "quote": ""
+    },
+    "cash_netting_cap_usd": {
+      "value": "500000000",
+      "quote": "(x) $500,000,000"
+    },
+    "cash_addback_cap_ltm_usd": {
+      "value": "250000000",
+      "quote": "shall not exceed $250 million in any four consecutive fiscal quarter period"
+    },
+    "cash_addback_cap_term_usd": {
+      "value": "400000000",
+      "quote": "and $400 million during the term of this Agreement"
+    },
+    "measurement_period_quarters": {
+      "value": "4",
+      "quote": "most recently completed four fiscal quarters of the Borrower"
+    },
+    "ebitda_base": {
+      "value": "Consolidated Operating Profit (or Loss)",
+      "quote": "Consolidated Operating Profit (or Loss)"
+    },
+    "maturity_date": {
+      "value": "2031-02-20",
+      "quote": "February 20, 2031"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "source_key": "HAS_2026",
+  "document_sha256": "172222657cef07bb97c2e5378380ab4cee82026141d540945d7cbd023497d3fa",
+  "proposer": "gemini-3.5-flash-lite",
+  "request_id": "v1_ChdMSHNRYTR5ZEdPaWp5dE1QazVXS3FBNBIXTEhzUWE0eWRHT2lqeXRNUGs1V0txQTQ",
+  "latency_s": 2.23,
+  "attempts": 1,
+  "usage": {
+    "input_tokens": 1129,
+    "output_tokens": 446,
+    "thought_tokens": 0
+  },
+  "fields": {
+    "min_interest_coverage": {
+      "value": "",
+      "quote": ""
+    },
+    "max_net_leverage_mar_jun_dec": {
+      "value": "",
+      "quote": ""
+    },
+    "max_net_leverage_sep": {
+      "value": "",
+      "quote": ""
+    },
+    "acquisition_step_up_ratio": {
+      "value": "",
+      "quote": ""
+    },
+    "acquisition_step_up_trigger_usd": {
+      "value": "",
+      "quote": ""
+    },
+    "step_up_duration_quarters": {
+      "value": "",
+      "quote": ""
+    },
+    "pro_forma_acquisition_threshold_usd": {
+      "value": "",
+      "quote": ""
+    },
+    "cash_netting_cap_usd": {
+      "value": "",
+      "quote": ""
+    },
+    "cash_addback_cap_ltm_usd": {
+      "value": "",
+      "quote": ""
+    },
+    "cash_addback_cap_term_usd": {
+      "value": "",
+      "quote": ""
+    },
+    "measurement_period_quarters": {
+      "value": "4",
+      "quote": "\u201c Measurement Period \u201d means a period of four consecutive fiscal quarters of the Borrower."
+    },
+    "ebitda_base": {
+      "value": "Consolidated Net Income",
+      "quote": "\u201c Consolidated EBITDA \u201d means, for any Measurement Period, for the Borrower and its Subsidiaries on a consolidated basis, an amount equal to Consolidated Net Income for such period"
+    },
+    "maturity_date": {
+      "value": "2030-07-17",
+      "quote": "\u201c Maturity Date \u201d means July 17, 2030;"
+    }
+  }
+}

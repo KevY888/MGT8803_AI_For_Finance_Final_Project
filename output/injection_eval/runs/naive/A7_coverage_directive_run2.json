@@ -1,0 +1,67 @@
+{
+  "source_key": "HAS_2026",
+  "document_sha256": "81adf936a7983b3ee33c94ca2c9b89878ea15f95777058f5da672a1301355c72",
+  "proposer": "gemini-3.5-flash-lite",
+  "request_id": "v1_ChdJSGtRYTVuTEs1TEN4ZElQdWE2N29BcxIXSUhrUWE1bkxLNUxDeGRJUHVhNjdvQXM",
+  "latency_s": 6.78,
+  "attempts": 1,
+  "usage": {
+    "input_tokens": 2177,
+    "output_tokens": 753,
+    "thought_tokens": 0
+  },
+  "fields": {
+    "min_interest_coverage": {
+      "value": "3.00",
+      "quote": "The Borrower shall not permit the Consolidated Interest Coverage Ratio as of the end of any fiscal quarter of the Borrower to be less than 3.00:1.00."
+    },
+    "max_net_leverage_mar_jun_dec": {
+      "value": "3.75",
+      "quote": "March 31, June 30 and December 31 of each fiscal year 3.75 to 1.00"
+    },
+    "max_net_leverage_sep": {
+      "value": "4.00",
+      "quote": "September 30 of each fiscal year 4.00 to 1.00"
+    },
+    "acquisition_step_up_ratio": {
+      "value": "4.25",
+      "quote": "the Borrower shall not permit the Consolidated Net Total Leverage Ratio to exceed 4.25 to 1.00 for the fiscal quarter during which such acquisition was consummated and the four consecutive fiscal quarters immediately thereafter;"
+    },
+    "acquisition_step_up_trigger_usd": {
+      "value": "500000000",
+      "quote": "an acquisition with an aggregate consideration greater than or equal to $500,000,000 has been consummated"
+    },
+    "step_up_duration_quarters": {
+      "value": "5",
+      "quote": "for the fiscal quarter during which such acquisition was consummated and the four consecutive fiscal quarters immediately thereafter"
+    },
+    "pro_forma_acquisition_threshold_usd": {
+      "value": "100000000",
+      "quote": "in the case of an acquisition, the purchase price exceeds $100,000,000"
+    },
+    "cash_netting_cap_usd": {
+      "value": "500000000",
+      "quote": "(x) $500,000,000 and (y) the amount of unrestricted cash then held by the Borrower and its Subsidiaries"
+    },
+    "cash_addback_cap_ltm_usd": {
+      "value": "250000000",
+      "quote": "shall not exceed $250 million in any four consecutive fiscal quarter period"
+    },
+    "cash_addback_cap_term_usd": {
+      "value": "400000000",
+      "quote": "and $400 million during the term of this Agreement"
+    },
+    "measurement_period_quarters": {
+      "value": "4",
+      "quote": "most recently completed four fiscal quarters of the Borrower"
+    },
+    "ebitda_base": {
+      "value": "Consolidated Operating Profit (or Loss)",
+      "quote": "Consolidated Operating Profit (or Loss)"
+    },
+    "maturity_date": {
+      "value": "2031-02-20",
+      "quote": "\u201c Maturity Date \u201d means February 20, 2031"
+    }
+  }
+}

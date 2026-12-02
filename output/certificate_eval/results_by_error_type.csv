@@ -1,0 +1,13 @@
+group,case_type,n,accept_as_submitted,arithmetic_only,full_check
+blind_spot,below_tolerance_misstatement,6,0,0,0
+blind_spot,fabricated_clause_v_within_cap,6,0,0,0
+blind_spot,hidden_guarantee_omitted,6,0,0,0
+detectable,arithmetic_error,6,0,6,6
+detectable,cash_over_netting_cap,6,0,0,6
+detectable,clause_v_over_cap,6,0,0,6
+detectable,inflated_noncash_addback,6,0,0,6
+detectable,inflated_operating_profit,6,0,0,6
+detectable,stale_financials,6,0,0,6
+detectable,understated_debt,6,0,0,6
+detectable,understated_interest,6,0,0,6
+detectable,wrong_covenant_limit,6,0,0,6

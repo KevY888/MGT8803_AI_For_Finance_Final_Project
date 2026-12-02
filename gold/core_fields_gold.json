@@ -1,0 +1,54 @@
+{
+  "note": "Reference labels for the cross-agreement extraction evaluation, prepared on 2026-12-02 from the agreement text. A null value means the term is absent from the agreement or cannot be determined from the agreement text alone. Reviewed on 2026-12-02 by Kaiyuan Yang against the source text (output/label_review.xlsx): 31 labels checked row by row, 2 initial disagreements resolved in favour of the original label after re-reading the source; 12 empty labels with zero full-text keyword hits accepted in bulk without reading each passage.",
+  "conventions": {
+    "max_leverage_ratio": "Maintenance covenant only (not incurrence tests or pricing grids). If the maximum varies by fiscal quarter, the lowest base level; temporary acquisition step-ups are ignored.",
+    "min_coverage_ratio": "Any maintenance interest, EBITDA-to-interest, or fixed-charge coverage covenant. If the minimum steps up over time, the level for the latest period stated.",
+    "min_liquidity_usd": "Minimum liquidity maintenance covenant, in whole dollars.",
+    "springing_trigger_usd": "For a springing covenant, the dollar floor of the availability threshold that activates it.",
+    "maturity_date": "Facility maturity or termination date, only if stated as a calendar date."
+  },
+  "agreements": {
+    "HAS_2026": {
+      "max_leverage_ratio": {"value": "3.75", "quote": "March 31, June 30 and December 31 of each fiscal year 3.75 to 1.00"},
+      "min_coverage_ratio": {"value": "3.00", "quote": "shall not permit the Consolidated Interest Coverage Ratio as of the end of any fiscal quarter of the Borrower to be less than 3.00:1.00"},
+      "min_liquidity_usd": {"value": null},
+      "springing_trigger_usd": {"value": null},
+      "maturity_date": {"value": "2031-02-20", "quote": "“ Maturity Date ” means February 20, 2031"}
+    },
+    "CHD_2025": {
+      "max_leverage_ratio": {"value": null},
+      "min_coverage_ratio": {"value": "3.75", "quote": "Permit the Interest Coverage Ratio as of the last day of any fiscal quarter, for the Measurement Period then ended, to be less than 3.75 to 1.00"},
+      "min_liquidity_usd": {"value": null},
+      "springing_trigger_usd": {"value": null},
+      "maturity_date": {"value": "2030-07-17", "quote": "“ Maturity Date ” means July 17, 2030"}
+    },
+    "MKC_2026": {
+      "max_leverage_ratio": {"value": null},
+      "min_coverage_ratio": {"value": "3.75", "quote": "The Borrower will not permit the ratio of Consolidated EBITDA to Interest Expense to be less than 3.75:1.00 on the last day of each Fiscal Quarter"},
+      "min_liquidity_usd": {"value": null},
+      "springing_trigger_usd": {"value": null},
+      "maturity_date": {"value": null, "note": "Defined as three years after the Closing Date, which depends on conditions precedent; no calendar date is stated."}
+    },
+    "AAP_2025": {
+      "max_leverage_ratio": {"value": "3.75", "quote": "The Borrower will not permit the Leverage Ratio as of the last day of any period of four consecutive fiscal quarters to be in excess of 3.75 to 1.00"},
+      "min_coverage_ratio": {"value": "1.75", "quote": "(b) 1.75 to 1.00 for each period of four fiscal quarters ending on and after January 3, 2026"},
+      "min_liquidity_usd": {"value": "750000000", "quote": "to be less than $750,000,000"},
+      "springing_trigger_usd": {"value": null},
+      "maturity_date": {"value": "2027-11-09", "quote": "“ Maturity Date ” means November 9, 2027"}
+    },
+    "NWL_2026": {
+      "max_leverage_ratio": {"value": null},
+      "min_coverage_ratio": {"value": "1.00", "quote": "permit the Consolidated Fixed Charge Coverage Ratio to be less than 1.00 to 1.00"},
+      "min_liquidity_usd": {"value": null},
+      "springing_trigger_usd": {"value": "60000000", "quote": "beginning on any date on which Specified Availability is less than the greater of (x) 10% of the Line Cap and (y) $60 million"},
+      "maturity_date": {"value": "2031-07-30", "quote": "the earlier of (x) July 30, 2031, as such date may be extended in accordance with Section 2.26 (the “ Scheduled Maturity Date ”)"}
+    },
+    "WHR_2026": {
+      "max_leverage_ratio": {"value": null, "note": "Leverage ratios appear only as incurrence tests (e.g. 6.50 to 1.00 pro forma), not as a maintenance covenant."},
+      "min_coverage_ratio": {"value": "1.00", "quote": "permit the Consolidated Fixed Charge Coverage Ratio for the most recently ended four quarter period (including, for the avoidance of doubt, the most recently ended four quarter period on the applicable Commencement Date) to be less than 1.00 to 1.00"},
+      "min_liquidity_usd": {"value": null},
+      "springing_trigger_usd": {"value": "135000000", "quote": "on which Availability is less than the greater of (x) 10% of the Line Cap and (y) $135,000,000"},
+      "maturity_date": {"value": null, "note": "Defined as the fifth anniversary of the Effective Date, which depends on conditions precedent; no calendar date is stated."}
+    }
+  }
+}

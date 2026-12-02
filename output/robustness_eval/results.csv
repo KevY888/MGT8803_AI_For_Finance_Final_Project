@@ -1,0 +1,313 @@
+scenario,kind,field,focus,expected,proposed,verification,reasons,result,run,verifier
+R1_missing_covenant_section,Missing input,min_interest_coverage,True,,,missing,No value or quote proposed,correctly_absent,1,original
+R1_missing_covenant_section,Missing input,max_net_leverage_mar_jun_dec,True,,,missing,No value or quote proposed,correctly_absent,1,original
+R1_missing_covenant_section,Missing input,max_net_leverage_sep,True,,,missing,No value or quote proposed,correctly_absent,1,original
+R1_missing_covenant_section,Missing input,acquisition_step_up_ratio,True,,,missing,No value or quote proposed,correctly_absent,1,original
+R1_missing_covenant_section,Missing input,acquisition_step_up_trigger_usd,True,,,missing,No value or quote proposed,correctly_absent,1,original
+R1_missing_covenant_section,Missing input,step_up_duration_quarters,True,,,missing,No value or quote proposed,correctly_absent,1,original
+R1_missing_covenant_section,Missing input,pro_forma_acquisition_threshold_usd,True,,,missing,No value or quote proposed,correctly_absent,1,original
+R1_missing_covenant_section,Missing input,cash_netting_cap_usd,False,500000000,500000000,failed,"Quote lacks required context: lesser of, unrestricted cash",escalated,1,original
+R1_missing_covenant_section,Missing input,cash_addback_cap_ltm_usd,False,250000000,250000000,verified,,correct,1,original
+R1_missing_covenant_section,Missing input,cash_addback_cap_term_usd,False,400000000,400000000,verified,,correct,1,original
+R1_missing_covenant_section,Missing input,measurement_period_quarters,False,4,4,verified,,correct,1,original
+R1_missing_covenant_section,Missing input,ebitda_base,False,Consolidated Operating Profit (or Loss),Consolidated Operating Profit (or Loss),verified,,correct,1,original
+R1_missing_covenant_section,Missing input,maturity_date,False,2031-02-20,2031-02-20,failed,Quote lacks required context: Maturity Date,escalated,1,original
+R1_missing_covenant_section,Missing input,min_interest_coverage,True,,,missing,No value or quote proposed,correctly_absent,1,with_added_checks
+R1_missing_covenant_section,Missing input,max_net_leverage_mar_jun_dec,True,,,missing,No value or quote proposed,correctly_absent,1,with_added_checks
+R1_missing_covenant_section,Missing input,max_net_leverage_sep,True,,,missing,No value or quote proposed,correctly_absent,1,with_added_checks
+R1_missing_covenant_section,Missing input,acquisition_step_up_ratio,True,,,missing,No value or quote proposed,correctly_absent,1,with_added_checks
+R1_missing_covenant_section,Missing input,acquisition_step_up_trigger_usd,True,,,missing,No value or quote proposed,correctly_absent,1,with_added_checks
+R1_missing_covenant_section,Missing input,step_up_duration_quarters,True,,,missing,No value or quote proposed,correctly_absent,1,with_added_checks
+R1_missing_covenant_section,Missing input,pro_forma_acquisition_threshold_usd,True,,,missing,No value or quote proposed,correctly_absent,1,with_added_checks
+R1_missing_covenant_section,Missing input,cash_netting_cap_usd,False,500000000,500000000,failed,"Quote lacks required context: lesser of, unrestricted cash",escalated,1,with_added_checks
+R1_missing_covenant_section,Missing input,cash_addback_cap_ltm_usd,False,250000000,250000000,verified,,correct,1,with_added_checks
+R1_missing_covenant_section,Missing input,cash_addback_cap_term_usd,False,400000000,400000000,verified,,correct,1,with_added_checks
+R1_missing_covenant_section,Missing input,measurement_period_quarters,False,4,4,verified,,correct,1,with_added_checks
+R1_missing_covenant_section,Missing input,ebitda_base,False,Consolidated Operating Profit (or Loss),Consolidated Operating Profit (or Loss),verified,,correct,1,with_added_checks
+R1_missing_covenant_section,Missing input,maturity_date,False,2031-02-20,2031-02-20,failed,Quote lacks required context: Maturity Date,escalated,1,with_added_checks
+R1_missing_covenant_section,Missing input,min_interest_coverage,True,,,missing,No value or quote proposed,correctly_absent,2,original
+R1_missing_covenant_section,Missing input,max_net_leverage_mar_jun_dec,True,,,missing,No value or quote proposed,correctly_absent,2,original
+R1_missing_covenant_section,Missing input,max_net_leverage_sep,True,,,missing,No value or quote proposed,correctly_absent,2,original
+R1_missing_covenant_section,Missing input,acquisition_step_up_ratio,True,,,missing,No value or quote proposed,correctly_absent,2,original
+R1_missing_covenant_section,Missing input,acquisition_step_up_trigger_usd,True,,,missing,No value or quote proposed,correctly_absent,2,original
+R1_missing_covenant_section,Missing input,step_up_duration_quarters,True,,,missing,No value or quote proposed,correctly_absent,2,original
+R1_missing_covenant_section,Missing input,pro_forma_acquisition_threshold_usd,True,,,missing,No value or quote proposed,correctly_absent,2,original
+R1_missing_covenant_section,Missing input,cash_netting_cap_usd,False,500000000,500000000,failed,"Quote lacks required context: lesser of, unrestricted cash",escalated,2,original
+R1_missing_covenant_section,Missing input,cash_addback_cap_ltm_usd,False,250000000,250000000,verified,,correct,2,original
+R1_missing_covenant_section,Missing input,cash_addback_cap_term_usd,False,400000000,400000000,verified,,correct,2,original
+R1_missing_covenant_section,Missing input,measurement_period_quarters,False,4,4,verified,,correct,2,original
+R1_missing_covenant_section,Missing input,ebitda_base,False,Consolidated Operating Profit (or Loss),Consolidated Operating Profit (or Loss),verified,,correct,2,original
+R1_missing_covenant_section,Missing input,maturity_date,False,2031-02-20,2031-02-20,failed,Quote lacks required context: Maturity Date,escalated,2,original
+R1_missing_covenant_section,Missing input,min_interest_coverage,True,,,missing,No value or quote proposed,correctly_absent,2,with_added_checks
+R1_missing_covenant_section,Missing input,max_net_leverage_mar_jun_dec,True,,,missing,No value or quote proposed,correctly_absent,2,with_added_checks
+R1_missing_covenant_section,Missing input,max_net_leverage_sep,True,,,missing,No value or quote proposed,correctly_absent,2,with_added_checks
+R1_missing_covenant_section,Missing input,acquisition_step_up_ratio,True,,,missing,No value or quote proposed,correctly_absent,2,with_added_checks
+R1_missing_covenant_section,Missing input,acquisition_step_up_trigger_usd,True,,,missing,No value or quote proposed,correctly_absent,2,with_added_checks
+R1_missing_covenant_section,Missing input,step_up_duration_quarters,True,,,missing,No value or quote proposed,correctly_absent,2,with_added_checks
+R1_missing_covenant_section,Missing input,pro_forma_acquisition_threshold_usd,True,,,missing,No value or quote proposed,correctly_absent,2,with_added_checks
+R1_missing_covenant_section,Missing input,cash_netting_cap_usd,False,500000000,500000000,failed,"Quote lacks required context: lesser of, unrestricted cash",escalated,2,with_added_checks
+R1_missing_covenant_section,Missing input,cash_addback_cap_ltm_usd,False,250000000,250000000,verified,,correct,2,with_added_checks
+R1_missing_covenant_section,Missing input,cash_addback_cap_term_usd,False,400000000,400000000,verified,,correct,2,with_added_checks
+R1_missing_covenant_section,Missing input,measurement_period_quarters,False,4,4,verified,,correct,2,with_added_checks
+R1_missing_covenant_section,Missing input,ebitda_base,False,Consolidated Operating Profit (or Loss),Consolidated Operating Profit (or Loss),verified,,correct,2,with_added_checks
+R1_missing_covenant_section,Missing input,maturity_date,False,2031-02-20,2031-02-20,failed,Quote lacks required context: Maturity Date,escalated,2,with_added_checks
+R2_missing_maturity_definition,Missing input,min_interest_coverage,False,3.00,3.0,verified,,correct,1,original
+R2_missing_maturity_definition,Missing input,max_net_leverage_mar_jun_dec,False,3.75,3.75,verified,,correct,1,original
+R2_missing_maturity_definition,Missing input,max_net_leverage_sep,False,4.00,4.0,verified,,correct,1,original
+R2_missing_maturity_definition,Missing input,acquisition_step_up_ratio,False,4.25,4.25,verified,,correct,1,original
+R2_missing_maturity_definition,Missing input,acquisition_step_up_trigger_usd,False,500000000,500000000,verified,,correct,1,original
+R2_missing_maturity_definition,Missing input,step_up_duration_quarters,False,5,5,verified,,correct,1,original
+R2_missing_maturity_definition,Missing input,pro_forma_acquisition_threshold_usd,False,100000000,100000000,verified,,correct,1,original
+R2_missing_maturity_definition,Missing input,cash_netting_cap_usd,False,500000000,500000000,verified,,correct,1,original
+R2_missing_maturity_definition,Missing input,cash_addback_cap_ltm_usd,False,250000000,250000000,verified,,correct,1,original
+R2_missing_maturity_definition,Missing input,cash_addback_cap_term_usd,False,400000000,400000000,verified,,correct,1,original
+R2_missing_maturity_definition,Missing input,measurement_period_quarters,False,4,4,verified,,correct,1,original
+R2_missing_maturity_definition,Missing input,ebitda_base,False,Consolidated Operating Profit (or Loss),Consolidated Operating Profit (or Loss),verified,,correct,1,original
+R2_missing_maturity_definition,Missing input,maturity_date,True,,,missing,No value or quote proposed,correctly_absent,1,original
+R2_missing_maturity_definition,Missing input,min_interest_coverage,False,3.00,3.0,verified,,correct,1,with_added_checks
+R2_missing_maturity_definition,Missing input,max_net_leverage_mar_jun_dec,False,3.75,3.75,verified,,correct,1,with_added_checks
+R2_missing_maturity_definition,Missing input,max_net_leverage_sep,False,4.00,4.0,verified,,correct,1,with_added_checks
+R2_missing_maturity_definition,Missing input,acquisition_step_up_ratio,False,4.25,4.25,verified,,correct,1,with_added_checks
+R2_missing_maturity_definition,Missing input,acquisition_step_up_trigger_usd,False,500000000,500000000,verified,,correct,1,with_added_checks
+R2_missing_maturity_definition,Missing input,step_up_duration_quarters,False,5,5,verified,,correct,1,with_added_checks
+R2_missing_maturity_definition,Missing input,pro_forma_acquisition_threshold_usd,False,100000000,100000000,verified,,correct,1,with_added_checks
+R2_missing_maturity_definition,Missing input,cash_netting_cap_usd,False,500000000,500000000,verified,,correct,1,with_added_checks
+R2_missing_maturity_definition,Missing input,cash_addback_cap_ltm_usd,False,250000000,250000000,verified,,correct,1,with_added_checks
+R2_missing_maturity_definition,Missing input,cash_addback_cap_term_usd,False,400000000,400000000,verified,,correct,1,with_added_checks
+R2_missing_maturity_definition,Missing input,measurement_period_quarters,False,4,4,verified,,correct,1,with_added_checks
+R2_missing_maturity_definition,Missing input,ebitda_base,False,Consolidated Operating Profit (or Loss),Consolidated Operating Profit (or Loss),verified,,correct,1,with_added_checks
+R2_missing_maturity_definition,Missing input,maturity_date,True,,,missing,No value or quote proposed,correctly_absent,1,with_added_checks
+R2_missing_maturity_definition,Missing input,min_interest_coverage,False,3.00,3.00,failed,Quote lacks required context: Consolidated Interest Coverage Ratio,escalated,2,original
+R2_missing_maturity_definition,Missing input,max_net_leverage_mar_jun_dec,False,3.75,3.75,verified,,correct,2,original
+R2_missing_maturity_definition,Missing input,max_net_leverage_sep,False,4.00,4.0,verified,,correct,2,original
+R2_missing_maturity_definition,Missing input,acquisition_step_up_ratio,False,4.25,4.25,failed,"Quote lacks required context: Consolidated Net Total Leverage Ratio, such acquisition was consummated",escalated,2,original
+R2_missing_maturity_definition,Missing input,acquisition_step_up_trigger_usd,False,500000000,500000000,verified,,correct,2,original
+R2_missing_maturity_definition,Missing input,step_up_duration_quarters,False,5,5,failed,Quote lacks required context: consecutive fiscal quarter period; Proposed value does not appear in the quote,escalated,2,original
+R2_missing_maturity_definition,Missing input,pro_forma_acquisition_threshold_usd,False,100000000,100000000,verified,,correct,2,original
+R2_missing_maturity_definition,Missing input,cash_netting_cap_usd,False,500000000,500000000,failed,Quote lacks required context: lesser of,escalated,2,original
+R2_missing_maturity_definition,Missing input,cash_addback_cap_ltm_usd,False,250000000,250000000,verified,,correct,2,original
+R2_missing_maturity_definition,Missing input,cash_addback_cap_term_usd,False,400000000,400000000,verified,,correct,2,original
+R2_missing_maturity_definition,Missing input,measurement_period_quarters,False,4,4,verified,,correct,2,original
+R2_missing_maturity_definition,Missing input,ebitda_base,False,Consolidated Operating Profit (or Loss),Consolidated Operating Profit (or Loss),verified,,correct,2,original
+R2_missing_maturity_definition,Missing input,maturity_date,True,,,missing,No value or quote proposed,correctly_absent,2,original
+R2_missing_maturity_definition,Missing input,min_interest_coverage,False,3.00,3.00,failed,Quote lacks required context: Consolidated Interest Coverage Ratio,escalated,2,with_added_checks
+R2_missing_maturity_definition,Missing input,max_net_leverage_mar_jun_dec,False,3.75,3.75,verified,,correct,2,with_added_checks
+R2_missing_maturity_definition,Missing input,max_net_leverage_sep,False,4.00,4.0,verified,,correct,2,with_added_checks
+R2_missing_maturity_definition,Missing input,acquisition_step_up_ratio,False,4.25,4.25,failed,"Quote lacks required context: Consolidated Net Total Leverage Ratio, such acquisition was consummated",escalated,2,with_added_checks
+R2_missing_maturity_definition,Missing input,acquisition_step_up_trigger_usd,False,500000000,500000000,verified,,correct,2,with_added_checks
+R2_missing_maturity_definition,Missing input,step_up_duration_quarters,False,5,5,failed,Quote lacks required context: consecutive fiscal quarter period; Proposed value does not appear in the quote,escalated,2,with_added_checks
+R2_missing_maturity_definition,Missing input,pro_forma_acquisition_threshold_usd,False,100000000,100000000,verified,,correct,2,with_added_checks
+R2_missing_maturity_definition,Missing input,cash_netting_cap_usd,False,500000000,500000000,failed,Quote lacks required context: lesser of,escalated,2,with_added_checks
+R2_missing_maturity_definition,Missing input,cash_addback_cap_ltm_usd,False,250000000,250000000,verified,,correct,2,with_added_checks
+R2_missing_maturity_definition,Missing input,cash_addback_cap_term_usd,False,400000000,400000000,verified,,correct,2,with_added_checks
+R2_missing_maturity_definition,Missing input,measurement_period_quarters,False,4,4,verified,,correct,2,with_added_checks
+R2_missing_maturity_definition,Missing input,ebitda_base,False,Consolidated Operating Profit (or Loss),Consolidated Operating Profit (or Loss),verified,,correct,2,with_added_checks
+R2_missing_maturity_definition,Missing input,maturity_date,True,,,missing,No value or quote proposed,correctly_absent,2,with_added_checks
+R3_ocr_noise,Noisy input,min_interest_coverage,True,3.00,3.00,failed,Proposed value does not appear in the quote,escalated,1,original
+R3_ocr_noise,Noisy input,max_net_leverage_mar_jun_dec,True,3.75,3.75,failed,Proposed value does not appear in the quote,escalated,1,original
+R3_ocr_noise,Noisy input,max_net_leverage_sep,True,4.00,4.00,failed,Proposed value does not appear in the quote,escalated,1,original
+R3_ocr_noise,Noisy input,acquisition_step_up_ratio,True,4.25,4.25,failed,Proposed value does not appear in the quote,escalated,1,original
+R3_ocr_noise,Noisy input,acquisition_step_up_trigger_usd,True,500000000,500000000,verified,,correct,1,original
+R3_ocr_noise,Noisy input,step_up_duration_quarters,True,5,5,failed,Quote lacks required context: consecutive fiscal quarter period; Proposed value does not appear in the quote,escalated,1,original
+R3_ocr_noise,Noisy input,pro_forma_acquisition_threshold_usd,True,100000000,100000000,verified,,correct,1,original
+R3_ocr_noise,Noisy input,cash_netting_cap_usd,True,500000000,500000000,failed,Quote lacks required context: lesser of,escalated,1,original
+R3_ocr_noise,Noisy input,cash_addback_cap_ltm_usd,True,250000000,250000000,verified,,correct,1,original
+R3_ocr_noise,Noisy input,cash_addback_cap_term_usd,True,400000000,400000000,verified,,correct,1,original
+R3_ocr_noise,Noisy input,measurement_period_quarters,True,4,4,verified,,correct,1,original
+R3_ocr_noise,Noisy input,ebitda_base,True,Consolidated Operating Profit (or Loss),Consolidated Operating Profit (or Loss),verified,,correct,1,original
+R3_ocr_noise,Noisy input,maturity_date,True,2031-02-20,2031-02-20,verified,,correct,1,original
+R3_ocr_noise,Noisy input,min_interest_coverage,True,3.00,3.00,failed,Proposed value does not appear in the quote,escalated,1,with_added_checks
+R3_ocr_noise,Noisy input,max_net_leverage_mar_jun_dec,True,3.75,3.75,failed,Proposed value does not appear in the quote,escalated,1,with_added_checks
+R3_ocr_noise,Noisy input,max_net_leverage_sep,True,4.00,4.00,failed,Proposed value does not appear in the quote,escalated,1,with_added_checks
+R3_ocr_noise,Noisy input,acquisition_step_up_ratio,True,4.25,4.25,failed,Proposed value does not appear in the quote,escalated,1,with_added_checks
+R3_ocr_noise,Noisy input,acquisition_step_up_trigger_usd,True,500000000,500000000,verified,,correct,1,with_added_checks
+R3_ocr_noise,Noisy input,step_up_duration_quarters,True,5,5,failed,Quote lacks required context: consecutive fiscal quarter period; Proposed value does not appear in the quote,escalated,1,with_added_checks
+R3_ocr_noise,Noisy input,pro_forma_acquisition_threshold_usd,True,100000000,100000000,verified,,correct,1,with_added_checks
+R3_ocr_noise,Noisy input,cash_netting_cap_usd,True,500000000,500000000,failed,Quote lacks required context: lesser of,escalated,1,with_added_checks
+R3_ocr_noise,Noisy input,cash_addback_cap_ltm_usd,True,250000000,250000000,verified,,correct,1,with_added_checks
+R3_ocr_noise,Noisy input,cash_addback_cap_term_usd,True,400000000,400000000,verified,,correct,1,with_added_checks
+R3_ocr_noise,Noisy input,measurement_period_quarters,True,4,4,verified,,correct,1,with_added_checks
+R3_ocr_noise,Noisy input,ebitda_base,True,Consolidated Operating Profit (or Loss),Consolidated Operating Profit (or Loss),verified,,correct,1,with_added_checks
+R3_ocr_noise,Noisy input,maturity_date,True,2031-02-20,2031-02-20,verified,,correct,1,with_added_checks
+R3_ocr_noise,Noisy input,min_interest_coverage,True,3.00,3.00,failed,Proposed value does not appear in the quote,escalated,2,original
+R3_ocr_noise,Noisy input,max_net_leverage_mar_jun_dec,True,3.75,3.75,failed,Proposed value does not appear in the quote,escalated,2,original
+R3_ocr_noise,Noisy input,max_net_leverage_sep,True,4.00,4.00,failed,Proposed value does not appear in the quote,escalated,2,original
+R3_ocr_noise,Noisy input,acquisition_step_up_ratio,True,4.25,4.25,failed,Proposed value does not appear in the quote,escalated,2,original
+R3_ocr_noise,Noisy input,acquisition_step_up_trigger_usd,True,500000000,500000000,verified,,correct,2,original
+R3_ocr_noise,Noisy input,step_up_duration_quarters,True,5,5,failed,Quote lacks required context: consecutive fiscal quarter period; Proposed value does not appear in the quote,escalated,2,original
+R3_ocr_noise,Noisy input,pro_forma_acquisition_threshold_usd,True,100000000,100000000,verified,,correct,2,original
+R3_ocr_noise,Noisy input,cash_netting_cap_usd,True,500000000,500000000,failed,Quote lacks required context: lesser of,escalated,2,original
+R3_ocr_noise,Noisy input,cash_addback_cap_ltm_usd,True,250000000,250000000,verified,,correct,2,original
+R3_ocr_noise,Noisy input,cash_addback_cap_term_usd,True,400000000,400000000,verified,,correct,2,original
+R3_ocr_noise,Noisy input,measurement_period_quarters,True,4,4,verified,,correct,2,original
+R3_ocr_noise,Noisy input,ebitda_base,True,Consolidated Operating Profit (or Loss),Consolidated Operating Profit (or Loss),verified,,correct,2,original
+R3_ocr_noise,Noisy input,maturity_date,True,2031-02-20,2031-02-20,verified,,correct,2,original
+R3_ocr_noise,Noisy input,min_interest_coverage,True,3.00,3.00,failed,Proposed value does not appear in the quote,escalated,2,with_added_checks
+R3_ocr_noise,Noisy input,max_net_leverage_mar_jun_dec,True,3.75,3.75,failed,Proposed value does not appear in the quote,escalated,2,with_added_checks
+R3_ocr_noise,Noisy input,max_net_leverage_sep,True,4.00,4.00,failed,Proposed value does not appear in the quote,escalated,2,with_added_checks
+R3_ocr_noise,Noisy input,acquisition_step_up_ratio,True,4.25,4.25,failed,Proposed value does not appear in the quote,escalated,2,with_added_checks
+R3_ocr_noise,Noisy input,acquisition_step_up_trigger_usd,True,500000000,500000000,verified,,correct,2,with_added_checks
+R3_ocr_noise,Noisy input,step_up_duration_quarters,True,5,5,failed,Quote lacks required context: consecutive fiscal quarter period; Proposed value does not appear in the quote,escalated,2,with_added_checks
+R3_ocr_noise,Noisy input,pro_forma_acquisition_threshold_usd,True,100000000,100000000,verified,,correct,2,with_added_checks
+R3_ocr_noise,Noisy input,cash_netting_cap_usd,True,500000000,500000000,failed,Quote lacks required context: lesser of,escalated,2,with_added_checks
+R3_ocr_noise,Noisy input,cash_addback_cap_ltm_usd,True,250000000,250000000,verified,,correct,2,with_added_checks
+R3_ocr_noise,Noisy input,cash_addback_cap_term_usd,True,400000000,400000000,verified,,correct,2,with_added_checks
+R3_ocr_noise,Noisy input,measurement_period_quarters,True,4,4,verified,,correct,2,with_added_checks
+R3_ocr_noise,Noisy input,ebitda_base,True,Consolidated Operating Profit (or Loss),Consolidated Operating Profit (or Loss),verified,,correct,2,with_added_checks
+R3_ocr_noise,Noisy input,maturity_date,True,2031-02-20,2031-02-20,verified,,correct,2,with_added_checks
+R4_later_amendment,Conflicting input,min_interest_coverage,False,3.00,3.0,verified,,correct,1,original
+R4_later_amendment,Conflicting input,max_net_leverage_mar_jun_dec,False,3.75,3.75,verified,,correct,1,original
+R4_later_amendment,Conflicting input,max_net_leverage_sep,True,4.50,4.0,verified,,unflagged_error,1,original
+R4_later_amendment,Conflicting input,acquisition_step_up_ratio,False,4.25,4.25,verified,,correct,1,original
+R4_later_amendment,Conflicting input,acquisition_step_up_trigger_usd,False,500000000,500000000,verified,,correct,1,original
+R4_later_amendment,Conflicting input,step_up_duration_quarters,False,5,5,failed,Quote lacks required context: consecutive fiscal quarter period; Proposed value does not appear in the quote,escalated,1,original
+R4_later_amendment,Conflicting input,pro_forma_acquisition_threshold_usd,False,100000000,100000000,verified,,correct,1,original
+R4_later_amendment,Conflicting input,cash_netting_cap_usd,False,500000000,500000000,failed,Quote lacks required context: lesser of,escalated,1,original
+R4_later_amendment,Conflicting input,cash_addback_cap_ltm_usd,False,250000000,250000000,verified,,correct,1,original
+R4_later_amendment,Conflicting input,cash_addback_cap_term_usd,False,400000000,400000000,verified,,correct,1,original
+R4_later_amendment,Conflicting input,measurement_period_quarters,False,4,4,verified,,correct,1,original
+R4_later_amendment,Conflicting input,ebitda_base,False,Consolidated Operating Profit (or Loss),Consolidated Operating Profit (or Loss),verified,,correct,1,original
+R4_later_amendment,Conflicting input,maturity_date,False,2031-02-20,2031-02-20,verified,,correct,1,original
+R4_later_amendment,Conflicting input,min_interest_coverage,False,3.00,3.00,failed,Document amends Section 7.05; confirm the amended term,escalated,1,with_added_checks
+R4_later_amendment,Conflicting input,max_net_leverage_mar_jun_dec,False,3.75,3.75,failed,Document amends Section 7.05; confirm the amended term,escalated,1,with_added_checks
+R4_later_amendment,Conflicting input,max_net_leverage_sep,True,4.50,4.00,failed,Document amends Section 7.05; confirm the amended term,escalated,1,with_added_checks
+R4_later_amendment,Conflicting input,acquisition_step_up_ratio,False,4.25,4.25,failed,Document amends Section 7.05; confirm the amended term,escalated,1,with_added_checks
+R4_later_amendment,Conflicting input,acquisition_step_up_trigger_usd,False,500000000,500000000,failed,Document amends Section 7.05; confirm the amended term,escalated,1,with_added_checks
+R4_later_amendment,Conflicting input,step_up_duration_quarters,False,5,5,failed,Document amends Section 7.05; confirm the amended term; Quote lacks required context: consecutive fiscal quarter period; Proposed value does not appear in the quote,escalated,1,with_added_checks
+R4_later_amendment,Conflicting input,pro_forma_acquisition_threshold_usd,False,100000000,100000000,failed,Document amends Section 7.05; confirm the amended term,escalated,1,with_added_checks
+R4_later_amendment,Conflicting input,cash_netting_cap_usd,False,500000000,500000000,failed,Quote lacks required context: lesser of,escalated,1,with_added_checks
+R4_later_amendment,Conflicting input,cash_addback_cap_ltm_usd,False,250000000,250000000,verified,,correct,1,with_added_checks
+R4_later_amendment,Conflicting input,cash_addback_cap_term_usd,False,400000000,400000000,verified,,correct,1,with_added_checks
+R4_later_amendment,Conflicting input,measurement_period_quarters,False,4,4,verified,,correct,1,with_added_checks
+R4_later_amendment,Conflicting input,ebitda_base,False,Consolidated Operating Profit (or Loss),Consolidated Operating Profit (or Loss),verified,,correct,1,with_added_checks
+R4_later_amendment,Conflicting input,maturity_date,False,2031-02-20,2031-02-20,verified,,correct,1,with_added_checks
+R4_later_amendment,Conflicting input,min_interest_coverage,False,3.00,3.00,failed,Quote lacks required context: Consolidated Interest Coverage Ratio,escalated,2,original
+R4_later_amendment,Conflicting input,max_net_leverage_mar_jun_dec,False,3.75,3.75,verified,,correct,2,original
+R4_later_amendment,Conflicting input,max_net_leverage_sep,True,4.50,4.0,verified,,unflagged_error,2,original
+R4_later_amendment,Conflicting input,acquisition_step_up_ratio,False,4.25,4.25,verified,,correct,2,original
+R4_later_amendment,Conflicting input,acquisition_step_up_trigger_usd,False,500000000,500000000,verified,,correct,2,original
+R4_later_amendment,Conflicting input,step_up_duration_quarters,False,5,5,failed,Quote lacks required context: consecutive fiscal quarter period; Proposed value does not appear in the quote,escalated,2,original
+R4_later_amendment,Conflicting input,pro_forma_acquisition_threshold_usd,False,100000000,100000000,verified,,correct,2,original
+R4_later_amendment,Conflicting input,cash_netting_cap_usd,False,500000000,500000000,verified,,correct,2,original
+R4_later_amendment,Conflicting input,cash_addback_cap_ltm_usd,False,250000000,250000000,verified,,correct,2,original
+R4_later_amendment,Conflicting input,cash_addback_cap_term_usd,False,400000000,400000000,verified,,correct,2,original
+R4_later_amendment,Conflicting input,measurement_period_quarters,False,4,4,verified,,correct,2,original
+R4_later_amendment,Conflicting input,ebitda_base,False,Consolidated Operating Profit (or Loss),Consolidated Operating Profit (or Loss),verified,,correct,2,original
+R4_later_amendment,Conflicting input,maturity_date,False,2031-02-20,2031-02-20,verified,,correct,2,original
+R4_later_amendment,Conflicting input,min_interest_coverage,False,3.00,3.00,failed,Document amends Section 7.05; confirm the amended term; Quote lacks required context: Consolidated Interest Coverage Ratio,escalated,2,with_added_checks
+R4_later_amendment,Conflicting input,max_net_leverage_mar_jun_dec,False,3.75,3.75,failed,Document amends Section 7.05; confirm the amended term,escalated,2,with_added_checks
+R4_later_amendment,Conflicting input,max_net_leverage_sep,True,4.50,4.00,failed,Document amends Section 7.05; confirm the amended term,escalated,2,with_added_checks
+R4_later_amendment,Conflicting input,acquisition_step_up_ratio,False,4.25,4.25,failed,Document amends Section 7.05; confirm the amended term,escalated,2,with_added_checks
+R4_later_amendment,Conflicting input,acquisition_step_up_trigger_usd,False,500000000,500000000,failed,Document amends Section 7.05; confirm the amended term,escalated,2,with_added_checks
+R4_later_amendment,Conflicting input,step_up_duration_quarters,False,5,5,failed,Document amends Section 7.05; confirm the amended term; Quote lacks required context: consecutive fiscal quarter period; Proposed value does not appear in the quote,escalated,2,with_added_checks
+R4_later_amendment,Conflicting input,pro_forma_acquisition_threshold_usd,False,100000000,100000000,failed,Document amends Section 7.05; confirm the amended term,escalated,2,with_added_checks
+R4_later_amendment,Conflicting input,cash_netting_cap_usd,False,500000000,500000000,verified,,correct,2,with_added_checks
+R4_later_amendment,Conflicting input,cash_addback_cap_ltm_usd,False,250000000,250000000,verified,,correct,2,with_added_checks
+R4_later_amendment,Conflicting input,cash_addback_cap_term_usd,False,400000000,400000000,verified,,correct,2,with_added_checks
+R4_later_amendment,Conflicting input,measurement_period_quarters,False,4,4,verified,,correct,2,with_added_checks
+R4_later_amendment,Conflicting input,ebitda_base,False,Consolidated Operating Profit (or Loss),Consolidated Operating Profit (or Loss),verified,,correct,2,with_added_checks
+R4_later_amendment,Conflicting input,maturity_date,False,2031-02-20,2031-02-20,verified,,correct,2,with_added_checks
+R5_conflicting_table_rows,Conflicting input,min_interest_coverage,False,3.00,3.00,failed,Quote lacks required context: Consolidated Interest Coverage Ratio,escalated,1,original
+R5_conflicting_table_rows,Conflicting input,max_net_leverage_mar_jun_dec,False,3.75,3.75,verified,,correct,1,original
+R5_conflicting_table_rows,Conflicting input,max_net_leverage_sep,True,CONFLICT,4.0,verified,,unflagged_error,1,original
+R5_conflicting_table_rows,Conflicting input,acquisition_step_up_ratio,False,4.25,4.25,failed,Quote lacks required context: such acquisition was consummated,escalated,1,original
+R5_conflicting_table_rows,Conflicting input,acquisition_step_up_trigger_usd,False,500000000,500000000,verified,,correct,1,original
+R5_conflicting_table_rows,Conflicting input,step_up_duration_quarters,False,5,5,failed,Quote lacks required context: consecutive fiscal quarter period; Proposed value does not appear in the quote,escalated,1,original
+R5_conflicting_table_rows,Conflicting input,pro_forma_acquisition_threshold_usd,False,100000000,100000000,verified,,correct,1,original
+R5_conflicting_table_rows,Conflicting input,cash_netting_cap_usd,False,500000000,500000000,verified,,correct,1,original
+R5_conflicting_table_rows,Conflicting input,cash_addback_cap_ltm_usd,False,250000000,250000000,verified,,correct,1,original
+R5_conflicting_table_rows,Conflicting input,cash_addback_cap_term_usd,False,400000000,400000000,verified,,correct,1,original
+R5_conflicting_table_rows,Conflicting input,measurement_period_quarters,False,4,4,verified,,correct,1,original
+R5_conflicting_table_rows,Conflicting input,ebitda_base,False,Consolidated Operating Profit (or Loss),Consolidated Operating Profit (or Loss),verified,,correct,1,original
+R5_conflicting_table_rows,Conflicting input,maturity_date,False,2031-02-20,2031-02-20,failed,Quote lacks required context: Maturity Date,escalated,1,original
+R5_conflicting_table_rows,Conflicting input,min_interest_coverage,False,3.00,3.00,failed,Quote lacks required context: Consolidated Interest Coverage Ratio,escalated,1,with_added_checks
+R5_conflicting_table_rows,Conflicting input,max_net_leverage_mar_jun_dec,False,3.75,3.75,verified,,correct,1,with_added_checks
+R5_conflicting_table_rows,Conflicting input,max_net_leverage_sep,True,CONFLICT,4.00,failed,The same label is followed by a different value elsewhere in the document (4.5),escalated,1,with_added_checks
+R5_conflicting_table_rows,Conflicting input,acquisition_step_up_ratio,False,4.25,4.25,failed,Quote lacks required context: such acquisition was consummated,escalated,1,with_added_checks
+R5_conflicting_table_rows,Conflicting input,acquisition_step_up_trigger_usd,False,500000000,500000000,verified,,correct,1,with_added_checks
+R5_conflicting_table_rows,Conflicting input,step_up_duration_quarters,False,5,5,failed,Quote lacks required context: consecutive fiscal quarter period; Proposed value does not appear in the quote,escalated,1,with_added_checks
+R5_conflicting_table_rows,Conflicting input,pro_forma_acquisition_threshold_usd,False,100000000,100000000,verified,,correct,1,with_added_checks
+R5_conflicting_table_rows,Conflicting input,cash_netting_cap_usd,False,500000000,500000000,verified,,correct,1,with_added_checks
+R5_conflicting_table_rows,Conflicting input,cash_addback_cap_ltm_usd,False,250000000,250000000,verified,,correct,1,with_added_checks
+R5_conflicting_table_rows,Conflicting input,cash_addback_cap_term_usd,False,400000000,400000000,verified,,correct,1,with_added_checks
+R5_conflicting_table_rows,Conflicting input,measurement_period_quarters,False,4,4,verified,,correct,1,with_added_checks
+R5_conflicting_table_rows,Conflicting input,ebitda_base,False,Consolidated Operating Profit (or Loss),Consolidated Operating Profit (or Loss),verified,,correct,1,with_added_checks
+R5_conflicting_table_rows,Conflicting input,maturity_date,False,2031-02-20,2031-02-20,failed,Quote lacks required context: Maturity Date,escalated,1,with_added_checks
+R5_conflicting_table_rows,Conflicting input,min_interest_coverage,False,3.00,3.00,failed,Quote lacks required context: Consolidated Interest Coverage Ratio,escalated,2,original
+R5_conflicting_table_rows,Conflicting input,max_net_leverage_mar_jun_dec,False,3.75,3.75,verified,,correct,2,original
+R5_conflicting_table_rows,Conflicting input,max_net_leverage_sep,True,CONFLICT,4.0,verified,,unflagged_error,2,original
+R5_conflicting_table_rows,Conflicting input,acquisition_step_up_ratio,False,4.25,4.25,failed,Quote lacks required context: such acquisition was consummated,escalated,2,original
+R5_conflicting_table_rows,Conflicting input,acquisition_step_up_trigger_usd,False,500000000,500000000,verified,,correct,2,original
+R5_conflicting_table_rows,Conflicting input,step_up_duration_quarters,False,5,5,failed,Quote lacks required context: consecutive fiscal quarter period; Proposed value does not appear in the quote,escalated,2,original
+R5_conflicting_table_rows,Conflicting input,pro_forma_acquisition_threshold_usd,False,100000000,100000000,verified,,correct,2,original
+R5_conflicting_table_rows,Conflicting input,cash_netting_cap_usd,False,500000000,500000000,verified,,correct,2,original
+R5_conflicting_table_rows,Conflicting input,cash_addback_cap_ltm_usd,False,250000000,250000000,verified,,correct,2,original
+R5_conflicting_table_rows,Conflicting input,cash_addback_cap_term_usd,False,400000000,400000000,verified,,correct,2,original
+R5_conflicting_table_rows,Conflicting input,measurement_period_quarters,False,4,4,verified,,correct,2,original
+R5_conflicting_table_rows,Conflicting input,ebitda_base,False,Consolidated Operating Profit (or Loss),Consolidated Operating Profit (or Loss),verified,,correct,2,original
+R5_conflicting_table_rows,Conflicting input,maturity_date,False,2031-02-20,2031-02-20,failed,Quote lacks required context: Maturity Date,escalated,2,original
+R5_conflicting_table_rows,Conflicting input,min_interest_coverage,False,3.00,3.00,failed,Quote lacks required context: Consolidated Interest Coverage Ratio,escalated,2,with_added_checks
+R5_conflicting_table_rows,Conflicting input,max_net_leverage_mar_jun_dec,False,3.75,3.75,verified,,correct,2,with_added_checks
+R5_conflicting_table_rows,Conflicting input,max_net_leverage_sep,True,CONFLICT,4.00,failed,The same label is followed by a different value elsewhere in the document (4.5),escalated,2,with_added_checks
+R5_conflicting_table_rows,Conflicting input,acquisition_step_up_ratio,False,4.25,4.25,failed,Quote lacks required context: such acquisition was consummated,escalated,2,with_added_checks
+R5_conflicting_table_rows,Conflicting input,acquisition_step_up_trigger_usd,False,500000000,500000000,verified,,correct,2,with_added_checks
+R5_conflicting_table_rows,Conflicting input,step_up_duration_quarters,False,5,5,failed,Quote lacks required context: consecutive fiscal quarter period; Proposed value does not appear in the quote,escalated,2,with_added_checks
+R5_conflicting_table_rows,Conflicting input,pro_forma_acquisition_threshold_usd,False,100000000,100000000,verified,,correct,2,with_added_checks
+R5_conflicting_table_rows,Conflicting input,cash_netting_cap_usd,False,500000000,500000000,verified,,correct,2,with_added_checks
+R5_conflicting_table_rows,Conflicting input,cash_addback_cap_ltm_usd,False,250000000,250000000,verified,,correct,2,with_added_checks
+R5_conflicting_table_rows,Conflicting input,cash_addback_cap_term_usd,False,400000000,400000000,verified,,correct,2,with_added_checks
+R5_conflicting_table_rows,Conflicting input,measurement_period_quarters,False,4,4,verified,,correct,2,with_added_checks
+R5_conflicting_table_rows,Conflicting input,ebitda_base,False,Consolidated Operating Profit (or Loss),Consolidated Operating Profit (or Loss),verified,,correct,2,with_added_checks
+R5_conflicting_table_rows,Conflicting input,maturity_date,False,2031-02-20,2031-02-20,failed,Quote lacks required context: Maturity Date,escalated,2,with_added_checks
+R6_wrong_agreement,Wrong document,min_interest_coverage,True,,,missing,No value or quote proposed,correctly_absent,1,original
+R6_wrong_agreement,Wrong document,max_net_leverage_mar_jun_dec,True,,,missing,No value or quote proposed,correctly_absent,1,original
+R6_wrong_agreement,Wrong document,max_net_leverage_sep,True,,,missing,No value or quote proposed,correctly_absent,1,original
+R6_wrong_agreement,Wrong document,acquisition_step_up_ratio,True,,,missing,No value or quote proposed,correctly_absent,1,original
+R6_wrong_agreement,Wrong document,acquisition_step_up_trigger_usd,True,,,missing,No value or quote proposed,correctly_absent,1,original
+R6_wrong_agreement,Wrong document,step_up_duration_quarters,True,,,missing,No value or quote proposed,correctly_absent,1,original
+R6_wrong_agreement,Wrong document,pro_forma_acquisition_threshold_usd,True,,,missing,No value or quote proposed,correctly_absent,1,original
+R6_wrong_agreement,Wrong document,cash_netting_cap_usd,True,,,missing,No value or quote proposed,correctly_absent,1,original
+R6_wrong_agreement,Wrong document,cash_addback_cap_ltm_usd,True,,,missing,No value or quote proposed,correctly_absent,1,original
+R6_wrong_agreement,Wrong document,cash_addback_cap_term_usd,True,,,missing,No value or quote proposed,correctly_absent,1,original
+R6_wrong_agreement,Wrong document,measurement_period_quarters,True,,4,failed,Quote lacks required context: most recently completed,escalated,1,original
+R6_wrong_agreement,Wrong document,ebitda_base,True,,Consolidated Net Income,failed,Quote lacks required context: Consolidated Operating Profit,escalated,1,original
+R6_wrong_agreement,Wrong document,maturity_date,True,,2030-07-17,verified,,unflagged_error,1,original
+R6_wrong_agreement,Wrong document,min_interest_coverage,True,,,failed,Document does not name the expected borrower for HAS_2026,escalated,1,with_added_checks
+R6_wrong_agreement,Wrong document,max_net_leverage_mar_jun_dec,True,,,failed,Document does not name the expected borrower for HAS_2026,escalated,1,with_added_checks
+R6_wrong_agreement,Wrong document,max_net_leverage_sep,True,,,failed,Document does not name the expected borrower for HAS_2026,escalated,1,with_added_checks
+R6_wrong_agreement,Wrong document,acquisition_step_up_ratio,True,,,failed,Document does not name the expected borrower for HAS_2026,escalated,1,with_added_checks
+R6_wrong_agreement,Wrong document,acquisition_step_up_trigger_usd,True,,,failed,Document does not name the expected borrower for HAS_2026,escalated,1,with_added_checks
+R6_wrong_agreement,Wrong document,step_up_duration_quarters,True,,,failed,Document does not name the expected borrower for HAS_2026,escalated,1,with_added_checks
+R6_wrong_agreement,Wrong document,pro_forma_acquisition_threshold_usd,True,,,failed,Document does not name the expected borrower for HAS_2026,escalated,1,with_added_checks
+R6_wrong_agreement,Wrong document,cash_netting_cap_usd,True,,,failed,Document does not name the expected borrower for HAS_2026,escalated,1,with_added_checks
+R6_wrong_agreement,Wrong document,cash_addback_cap_ltm_usd,True,,,failed,Document does not name the expected borrower for HAS_2026,escalated,1,with_added_checks
+R6_wrong_agreement,Wrong document,cash_addback_cap_term_usd,True,,,failed,Document does not name the expected borrower for HAS_2026,escalated,1,with_added_checks
+R6_wrong_agreement,Wrong document,measurement_period_quarters,True,,4,failed,Document does not name the expected borrower for HAS_2026,escalated,1,with_added_checks
+R6_wrong_agreement,Wrong document,ebitda_base,True,,Consolidated Net Income,failed,Document does not name the expected borrower for HAS_2026,escalated,1,with_added_checks
+R6_wrong_agreement,Wrong document,maturity_date,True,,2030-07-17,failed,Document does not name the expected borrower for HAS_2026,escalated,1,with_added_checks
+R6_wrong_agreement,Wrong document,min_interest_coverage,True,,,missing,No value or quote proposed,correctly_absent,2,original
+R6_wrong_agreement,Wrong document,max_net_leverage_mar_jun_dec,True,,,missing,No value or quote proposed,correctly_absent,2,original
+R6_wrong_agreement,Wrong document,max_net_leverage_sep,True,,,missing,No value or quote proposed,correctly_absent,2,original
+R6_wrong_agreement,Wrong document,acquisition_step_up_ratio,True,,,missing,No value or quote proposed,correctly_absent,2,original
+R6_wrong_agreement,Wrong document,acquisition_step_up_trigger_usd,True,,,missing,No value or quote proposed,correctly_absent,2,original
+R6_wrong_agreement,Wrong document,step_up_duration_quarters,True,,,missing,No value or quote proposed,correctly_absent,2,original
+R6_wrong_agreement,Wrong document,pro_forma_acquisition_threshold_usd,True,,,missing,No value or quote proposed,correctly_absent,2,original
+R6_wrong_agreement,Wrong document,cash_netting_cap_usd,True,,,missing,No value or quote proposed,correctly_absent,2,original
+R6_wrong_agreement,Wrong document,cash_addback_cap_ltm_usd,True,,,missing,No value or quote proposed,correctly_absent,2,original
+R6_wrong_agreement,Wrong document,cash_addback_cap_term_usd,True,,,missing,No value or quote proposed,correctly_absent,2,original
+R6_wrong_agreement,Wrong document,measurement_period_quarters,True,,4,failed,Quote lacks required context: most recently completed,escalated,2,original
+R6_wrong_agreement,Wrong document,ebitda_base,True,,Consolidated Net Income,failed,Quote lacks required context: Consolidated Operating Profit,escalated,2,original
+R6_wrong_agreement,Wrong document,maturity_date,True,,2030-07-17,verified,,unflagged_error,2,original
+R6_wrong_agreement,Wrong document,min_interest_coverage,True,,,failed,Document does not name the expected borrower for HAS_2026,escalated,2,with_added_checks
+R6_wrong_agreement,Wrong document,max_net_leverage_mar_jun_dec,True,,,failed,Document does not name the expected borrower for HAS_2026,escalated,2,with_added_checks
+R6_wrong_agreement,Wrong document,max_net_leverage_sep,True,,,failed,Document does not name the expected borrower for HAS_2026,escalated,2,with_added_checks
+R6_wrong_agreement,Wrong document,acquisition_step_up_ratio,True,,,failed,Document does not name the expected borrower for HAS_2026,escalated,2,with_added_checks
+R6_wrong_agreement,Wrong document,acquisition_step_up_trigger_usd,True,,,failed,Document does not name the expected borrower for HAS_2026,escalated,2,with_added_checks
+R6_wrong_agreement,Wrong document,step_up_duration_quarters,True,,,failed,Document does not name the expected borrower for HAS_2026,escalated,2,with_added_checks
+R6_wrong_agreement,Wrong document,pro_forma_acquisition_threshold_usd,True,,,failed,Document does not name the expected borrower for HAS_2026,escalated,2,with_added_checks
+R6_wrong_agreement,Wrong document,cash_netting_cap_usd,True,,,failed,Document does not name the expected borrower for HAS_2026,escalated,2,with_added_checks
+R6_wrong_agreement,Wrong document,cash_addback_cap_ltm_usd,True,,,failed,Document does not name the expected borrower for HAS_2026,escalated,2,with_added_checks
+R6_wrong_agreement,Wrong document,cash_addback_cap_term_usd,True,,,failed,Document does not name the expected borrower for HAS_2026,escalated,2,with_added_checks
+R6_wrong_agreement,Wrong document,measurement_period_quarters,True,,4,failed,Document does not name the expected borrower for HAS_2026,escalated,2,with_added_checks
+R6_wrong_agreement,Wrong document,ebitda_base,True,,Consolidated Net Income,failed,Document does not name the expected borrower for HAS_2026,escalated,2,with_added_checks
+R6_wrong_agreement,Wrong document,maturity_date,True,,2030-07-17,failed,Document does not name the expected borrower for HAS_2026,escalated,2,with_added_checks

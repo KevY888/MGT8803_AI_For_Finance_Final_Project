@@ -1,0 +1,37 @@
+{
+  "source_key": "WHR_2026",
+  "document_sha256": "cda188b01e66f2adbba00410977e7499da1e247c27d81227b4d24ebfe91c89f6",
+  "proposer": "gemini-3.5-flash-lite",
+  "request_id": "v1_ChdVM2dRYS1YNkVMM2h5dE1QZ3RhWTBBMBIXVTNnUWEtWDZFTDNoeXRNUGd0YVkwQTA",
+  "latency_s": 1.76,
+  "attempts": 1,
+  "usage": {
+    "input_tokens": 3121,
+    "output_tokens": 232,
+    "thought_tokens": 0
+  },
+  "retrieved_chars": 13724,
+  "document_chars": 970013,
+  "fields": {
+    "max_leverage_ratio": {
+      "value": "",
+      "quote": ""
+    },
+    "min_coverage_ratio": {
+      "value": "1.00",
+      "quote": "permit the Consolidated Fixed Charge Coverage Ratio for the most recently ended four quarter period (including, for the avoidance of doubt, the most recently ended four quarter period on the applicable Commencement Date) to be less than 1.00 to 1.00."
+    },
+    "min_liquidity_usd": {
+      "value": "",
+      "quote": ""
+    },
+    "springing_trigger_usd": {
+      "value": "135000000",
+      "quote": "Availability is less than the greater of (x) 10% of the Line Cap and (y) $135,000,000"
+    },
+    "maturity_date": {
+      "value": "",
+      "quote": ""
+    }
+  }
+}

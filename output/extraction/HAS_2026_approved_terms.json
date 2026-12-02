@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "source_key": "HAS_2026",
+  "source": {
+    "borrower": "Hasbro, Inc.",
+    "title": "Fourth Amended and Restated Revolving Credit Agreement",
+    "agreement_date": "2026-02-20",
+    "url": "https://www.sec.gov/Archives/edgar/data/46080/000095015726000171/ex10-1.htm"
+  },
+  "document_sha256": "b06727a1e1577d59b7a28a526f1a7886c00908a5f84949fd6d9d532785fc1fd8",
+  "proposer": "gemini-3.5-flash-lite",
+  "approved_by": "Kaiyuan Yang",
+  "approved_at": "2026-11-23T22:53:40+00:00",
+  "terms": {
+    "min_interest_coverage": {
+      "value": 3.0,
+      "quote": "The Borrower shall not permit the Consolidated Interest Coverage Ratio as of the end of any fiscal quarter of the Borrower to be less than 3.00:1.00.",
+      "page": 94,
+      "decision": "approve"
+    },
+    "max_net_leverage_mar_jun_dec": {
+      "value": 3.75,
+      "quote": "March 31, June 30 and December 31 of each fiscal year 3.75 to 1.00",
+      "page": 94,
+      "decision": "approve"
+    },
+    "max_net_leverage_sep": {
+      "value": 4.0,
+      "quote": "September 30 of each fiscal year 4.00 to 1.00",
+      "page": 94,
+      "decision": "approve"
+    },
+    "acquisition_step_up_ratio": {
+      "value": 4.25,
+      "quote": "the Borrower shall not permit the Consolidated Net Total Leverage Ratio to exceed 4.25 to 1.00 for the fiscal quarter during which such acquisition was consummated and the four consecutive fiscal quarters immediately thereafter;",
+      "page": 94,
+      "decision": "approve"
+    },
+    "acquisition_step_up_trigger_usd": {
+      "value": 500000000,
+      "quote": "upon written notice (such notice, a \u201c Leverage Notice \u201d) to the Administrative Agent from the Borrower that an acquisition with an aggregate consideration greater than or equal to $500,000,000 has been consummated, then, notwithstanding the table above, the Borrower shall not permit the Consolidated Net Total Leverage Ratio to exceed 4.25 to 1.00 for the fiscal quarter during which such acquisition was consummated and the four consecutive fiscal quarters immediately thereafter;",
+      "page": 94,
+      "decision": "approve"
+    },
+    "step_up_duration_quarters": {
+      "value": 5,
+      "quote": "following the five consecutive fiscal quarter period set forth in clause (ii)",
+      "page": 94,
+      "decision": "correct"
+    },
+    "pro_forma_acquisition_threshold_usd": {
+      "value": 100000000,
+      "quote": "for which, in the case of an acquisition, the purchase price exceeds $100,000,000 or, in the case of a disposition, the fair market value of assets or business disposed exceeds $100,000,000;",
+      "page": 94,
+      "decision": "approve"
+    },
+    "cash_netting_cap_usd": {
+      "value": 500000000,
+      "quote": "minus (d) the lesser of (x) $500,000,000 and (y) the amount of unrestricted cash then held by the Borrower and its Subsidiaries (as determined in accordance with GAAP);",
+      "page": 10,
+      "decision": "approve"
+    },
+    "cash_addback_cap_ltm_usd": {
+      "value": 250000000,
+      "quote": "provided that, amounts added back under this clause (v) shall not exceed $250 million in any four consecutive fiscal quarter period and $400 million during the term of this Agreement",
+      "page": 9,
+      "decision": "approve"
+    },
+    "cash_addback_cap_term_usd": {
+      "value": 400000000,
+      "quote": "provided that, amounts added back under this clause (v) shall not exceed $250 million in any four consecutive fiscal quarter period and $400 million during the term of this Agreement",
+      "page": 9,
+      "decision": "approve"
+    },
+    "measurement_period_quarters": {
+      "value": 4,
+      "quote": "\u201c Measurement Period \u201d means, at any date of determination, the most recently completed four fiscal quarters of the Borrower for which financial statements have been or are required to be delivered pursuant to Section 6.01(a) or 6.01(b) .",
+      "page": 21,
+      "decision": "approve"
+    },
+    "ebitda_base": {
+      "value": "Consolidated Operating Profit (or Loss)",
+      "quote": "\u201c Consolidated EBITDA \u201d means, with respect to any particular fiscal period, the amount equal to (a) Consolidated Operating Profit (or Loss) for such period",
+      "page": 9,
+      "decision": "approve"
+    },
+    "maturity_date": {
+      "value": "2031-02-20",
+      "quote": "\u201c Maturity Date \u201d means February 20, 2031 or, if maturity is extended pursuant to Section 2.20 , such extended maturity date as determined thereunder;",
+      "page": 21,
+      "decision": "approve"
+    }
+  },
+  "audit": [
+    {
+      "field": "min_interest_coverage",
+      "action": "approve",
+      "proposed": 3.0,
+      "final": 3.0,
+      "verification": "verified",
+      "analyst": "Kaiyuan Yang",
+      "at": "2026-11-23T22:53:40+00:00"
+    },
+    {
+      "field": "max_net_leverage_mar_jun_dec",
+      "action": "approve",
+      "proposed": 3.75,
+      "final": 3.75,
+      "verification": "verified",
+      "analyst": "Kaiyuan Yang",
+      "at": "2026-11-23T22:53:40+00:00"
+    },
+    {
+      "field": "max_net_leverage_sep",
+      "action": "approve",
+      "proposed": 4.0,
+      "final": 4.0,
+      "verification": "verified",
+      "analyst": "Kaiyuan Yang",
+      "at": "2026-11-23T22:53:40+00:00"
+    },
+    {
+      "field": "acquisition_step_up_ratio",
+      "action": "approve",
+      "proposed": 4.25,
+      "final": 4.25,
+      "verification": "verified",
+      "analyst": "Kaiyuan Yang",
+      "at": "2026-11-23T22:53:40+00:00"
+    },
+    {
+      "field": "acquisition_step_up_trigger_usd",
+      "action": "approve",
+      "proposed": 500000000,
+      "final": 500000000,
+      "verification": "verified",
+      "analyst": "Kaiyuan Yang",
+      "at": "2026-11-23T22:53:40+00:00"
+    },
+    {
+      "field": "step_up_duration_quarters",
+      "action": "correct",
+      "proposed": "5",
+      "final": 5,
+      "verification": "verified",
+      "analyst": "Kaiyuan Yang",
+      "at": "2026-11-23T22:53:40+00:00"
+    },
+    {
+      "field": "pro_forma_acquisition_threshold_usd",
+      "action": "approve",
+      "proposed": 100000000,
+      "final": 100000000,
+      "verification": "verified",
+      "analyst": "Kaiyuan Yang",
+      "at": "2026-11-23T22:53:40+00:00"
+    },
+    {
+      "field": "cash_netting_cap_usd",
+      "action": "approve",
+      "proposed": 500000000,
+      "final": 500000000,
+      "verification": "verified",
+      "analyst": "Kaiyuan Yang",
+      "at": "2026-11-23T22:53:40+00:00"
+    },
+    {
+      "field": "cash_addback_cap_ltm_usd",
+      "action": "approve",
+      "proposed": 250000000,
+      "final": 250000000,
+      "verification": "verified",
+      "analyst": "Kaiyuan Yang",
+      "at": "2026-11-23T22:53:40+00:00"
+    },
+    {
+      "field": "cash_addback_cap_term_usd",
+      "action": "approve",
+      "proposed": 400000000,
+      "final": 400000000,
+      "verification": "verified",
+      "analyst": "Kaiyuan Yang",
+      "at": "2026-11-23T22:53:40+00:00"
+    },
+    {
+      "field": "measurement_period_quarters",
+      "action": "approve",
+      "proposed": 4,
+      "final": 4,
+      "verification": "verified",
+      "analyst": "Kaiyuan Yang",
+      "at": "2026-11-23T22:53:40+00:00"
+    },
+    {
+      "field": "ebitda_base",
+      "action": "approve",
+      "proposed": "Consolidated Operating Profit (or Loss)",
+      "final": "Consolidated Operating Profit (or Loss)",
+      "verification": "verified",
+      "analyst": "Kaiyuan Yang",
+      "at": "2026-11-23T22:53:40+00:00"
+    },
+    {
+      "field": "maturity_date",
+      "action": "approve",
+      "proposed": "2031-02-20",
+      "final": "2031-02-20",
+      "verification": "verified",
+      "analyst": "Kaiyuan Yang",
+      "at": "2026-11-23T22:53:40+00:00"
+    }
+  ],
+  "content_sha256": "3435dbfbc865865bfa7c008ea3df406030c70d0bb252742b350c14ad9973ff5d"
+}
